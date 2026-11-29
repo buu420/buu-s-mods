@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-11-28T18:20:00.6610839Z",
+  "generatedAt": "2026-11-29T00:29:31.0266398Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -250,7 +250,7 @@
       "gameId": "final-fantasy-ix",
       "displayName": "Final Fantasy IX",
       "modName": "Echos of Gaia (Beta)",
-      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.33 adds ladder routes at Treno\u0027s dock and Doctor Tot\u0027s tower and announces the Confirm prompts at the call lever and Feed panel in Gargan Roo. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
+      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.34 repairs Cleyra\u0027s sand lever and party reunion routes, guides players to Vivi on the Red Rose, and improves the Alexandria cage and rotating staircase cues. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
       "steamAppId": "377840",
       "linuxSteamAppId": null,
       "exeName": "FF9_Launcher.exe",
@@ -4725,6 +4725,20 @@
         "sha256": "6034e0c1e8cc03d50f1bd26316cc4ec74085beb6be6e80a4d13692c3f6b8228e",
         "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.33",
         "notes": "Adds ladder routes for Baku and Doctor Tot\u0027s hatch and fixes the call lever and Feed panel prompts in Gargan Roo.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-ix",
+        "pluginId": "buu420",
+        "version": "0.1.34",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/echos-of-gaia/releases/download/v0.1.34/EchosOfGaia-v0.1.34-beta-amm.zip",
+        "sha256": "6c1a295f1d17320d7d6cadc0d5bd33bbb629e1a78ef1c02c7eabd1436618832e",
+        "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.34",
+        "notes": "Repairs Cleyra\u0027s sand lever and reunion routes, Vivi\u0027s approach on the Red Rose, and Alexandria\u0027s cage and rotating staircase cues.",
         "compatibility": null,
         "patreon": null
       }
