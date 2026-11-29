@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-11-29T00:29:31.0266398Z",
+  "generatedAt": "2026-11-29T10:14:30.7787629Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5241,6 +5241,20 @@
         "sha256": "dee0fd50823aac97b8a075403a569e7612e7b5057db87917104a9cbb0619c423",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.75",
         "notes": "Opening Objects in Mobliz Shipyard causes shorter stalls. The beacon updates sooner at running speed, and navigation follows reachable paths around Kol\u2019s pond and buildings.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.79",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.79/Visions-of-Grandshelt-0.2.79-Amethyst.zip",
+        "sha256": "7c9c067c8b4a8e7aa1699aa0700b69c4b01948c724d5f96879e53941eef4f938",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.79",
+        "notes": "Magitek Armor mounted navigation, named world-map entrances, improved routes to Kolobos Ruins and the Wind Shrine, and distance-based beacon pacing.",
         "compatibility": null,
         "patreon": null
       }
