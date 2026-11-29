@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-11-29T18:34:12.6136222Z",
+  "generatedAt": "2026-11-29T23:40:36.2201064Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -250,7 +250,7 @@
       "gameId": "final-fantasy-ix",
       "displayName": "Final Fantasy IX",
       "modName": "Echos of Gaia (Beta)",
-      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.35 improves Fossil Roo switch and gargant routes, first-visit navigation in Conde Petie, and the item shop passage in Black Mage Village. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
+      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.36 improves the second visit to Conde Petie, Mountain Path Story routes, and access to chests and the colored stone statues. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
       "steamAppId": "377840",
       "linuxSteamAppId": null,
       "exeName": "FF9_Launcher.exe",
@@ -4753,6 +4753,20 @@
         "sha256": "3f84a0a92c3387dead9afdd82f5558d9852d6c6ebbb3a9f93f6170957f75ae8d",
         "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.35",
         "notes": "Improves Story and automatic walking in Fossil Roo, Conde Petie, and Black Mage Village.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-ix",
+        "pluginId": "buu420",
+        "version": "0.1.36",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/echos-of-gaia/releases/download/v0.1.36/EchosOfGaia-v0.1.36-beta-amm.zip",
+        "sha256": "5e41768987004a537ae86c7b05e1ac7b9e72b71519e47afb726615da8dfab7ca",
+        "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.36",
+        "notes": "Improves the second visit to Conde Petie, Mountain Path Story navigation, and routes to chests and the four stone statues.",
         "compatibility": null,
         "patreon": null
       }
