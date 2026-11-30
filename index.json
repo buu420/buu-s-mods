@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-11-30T01:24:42.2837318Z",
+  "generatedAt": "2026-11-30T02:54:29.5062202Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5311,6 +5311,20 @@
         "sha256": "ec653d77cd121c4ded2d5521091544dd2de5093d66cb559ba623fd3d9dab462f",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.82",
         "notes": "Keeps tracked side-quest pins and beacon guidance after battle, improves menu speech, labels empty ability slots, and adds Vision Crystals to Objects.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.83",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.83/Visions-of-Grandshelt-0.2.83-Amethyst.zip",
+        "sha256": "38b43707072d1fd05607f971f6c4ad707feaf385d9254042a4a582f6dfad3e52",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.83",
+        "notes": "Story now guides you from the Dwarven Forge entrance to the lift and from the lower landing to Borin.",
         "compatibility": null,
         "patreon": null
       }
