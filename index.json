@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-11-30T02:54:29.5062202Z",
+  "generatedAt": "2026-11-30T07:43:06.1200611Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -250,7 +250,7 @@
       "gameId": "final-fantasy-ix",
       "displayName": "Final Fantasy IX",
       "modName": "Echos of Gaia (Beta)",
-      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.36 improves the second visit to Conde Petie, Mountain Path Story routes, and access to chests and the colored stone statues. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
+      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.37 improves auto-walk in the Iifa Tree and Madain Sari, including the cooking pot, dining-room chests, and the route to Eiko after the tree. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
       "steamAppId": "377840",
       "linuxSteamAppId": null,
       "exeName": "FF9_Launcher.exe",
@@ -4767,6 +4767,20 @@
         "sha256": "5e41768987004a537ae86c7b05e1ac7b9e72b71519e47afb726615da8dfab7ca",
         "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.36",
         "notes": "Improves the second visit to Conde Petie, Mountain Path Story navigation, and routes to chests and the four stone statues.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-ix",
+        "pluginId": "buu420",
+        "version": "0.1.37",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/echos-of-gaia/releases/download/v0.1.37/EchosOfGaia-v0.1.37-beta-amm.zip",
+        "sha256": "90adc90ad3d6975a762b1a04060729bdddb3f16fbdc351807b057b8d964f5ab0",
+        "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.37",
+        "notes": "Improves auto-walk in the Iifa Tree and Madain Sari, with routes to the cooking pot, dining-room chests, and Eiko.",
         "compatibility": null,
         "patreon": null
       }
