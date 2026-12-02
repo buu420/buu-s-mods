@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-01T19:02:51.7005482Z",
+  "generatedAt": "2026-12-02T02:51:09.1812611Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -250,7 +250,7 @@
       "gameId": "final-fantasy-ix",
       "displayName": "Final Fantasy IX",
       "modName": "Echos of Gaia (Beta)",
-      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.38 fixes Disc 3 Alexandria Castle navigation for Garnet and Zidane, including the Hallway and altar stairs. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
+      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.39 improves Blue Narciss shore navigation and card speech in Tetra Master, Tetra Triad, and Triple Triad. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
       "steamAppId": "377840",
       "linuxSteamAppId": null,
       "exeName": "FF9_Launcher.exe",
@@ -4795,6 +4795,20 @@
         "sha256": "8721c3d27bd0f84eba1c43222bf48dad301d98e35bebfdef43edd270095d99e1",
         "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.38",
         "notes": "Fixes Disc 3 Alexandria Castle routes through the Hallway and altar stairs for Garnet and Zidane.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-ix",
+        "pluginId": "buu420",
+        "version": "0.1.39",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/echos-of-gaia/releases/download/v0.1.39/EchosOfGaia-v0.1.39-beta-amm.zip",
+        "sha256": "45e2df1bc654eb6ccaee45b53f0324673b36c5e18fb7dbca9891473e37e810e7",
+        "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.39",
+        "notes": "Improves Blue Narciss sailing and disembarking, the Royal Chamber approach, and card feedback in all three rulesets.",
         "compatibility": null,
         "patreon": null
       }
