@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-02T02:51:09.1812611Z",
+  "generatedAt": "2026-12-02T06:12:20.6211537Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5367,6 +5367,20 @@
         "sha256": "38b43707072d1fd05607f971f6c4ad707feaf385d9254042a4a582f6dfad3e52",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.83",
         "notes": "Story now guides you from the Dwarven Forge entrance to the lift and from the lower landing to Borin.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.84",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.84/Visions-of-Grandshelt-0.2.84-Amethyst.zip",
+        "sha256": "b7d023f9659d23e1becbb9e3e431cde22b90ef7b48b979cb5fa36f5c5d6d8ddf",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.84",
+        "notes": "Water Shrine and Cave of Waters navigation, new audio descriptions, and a per-save battle description reset.",
         "compatibility": null,
         "patreon": null
       }
