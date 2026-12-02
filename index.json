@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-02T13:24:50.2134019Z",
+  "generatedAt": "2026-12-02T19:41:50.0312423Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5395,6 +5395,20 @@
         "sha256": "b7d023f9659d23e1becbb9e3e431cde22b90ef7b48b979cb5fa36f5c5d6d8ddf",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.84",
         "notes": "Water Shrine and Cave of Waters navigation, new audio descriptions, and a per-save battle description reset.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.85",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.85/Visions-of-Grandshelt-0.2.85-Amethyst.zip",
+        "sha256": "d5a5a62c5fc2d90e81eea82d0d2c6c18eb5acba5ad0c23a3452a8ae64236e6e5",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.85",
+        "notes": "Water Shrine guidance across the basin stairs, floating crates, and lower lift.",
         "compatibility": null,
         "patreon": null
       }
