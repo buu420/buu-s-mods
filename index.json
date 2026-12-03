@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-02T19:56:08.8007831Z",
+  "generatedAt": "2026-12-03T13:23:58.3517986Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -557,7 +557,7 @@
       "gameId": "dragon-ball-sparking-zero",
       "displayName": "DRAGON BALL: Sparking! ZERO",
       "modName": "Sparking Instinct",
-      "description": "Sparking Instinct reads supported menus, character selection, training, controls, battle gauges, and story screens. Buu420 made the audio descriptions for the main opening and post-tutorial movie.\n\nRequires Windows x64 and Steam build 24953175 (game version 3022.021.003.012.015). The ZIP includes the native reader, narration, Reloaded II, and Prism. Amethyst setup reuses x64 .NET 9 Desktop Runtime 9.0.8 or a later .NET 9 patch. If needed, setup offers the Microsoft installer. Close the game before installing, updating, or uninstalling. Start the game from Steam or its desktop shortcut.\n\nF6 reads the screen. F7 and F8 review items. F9 switches between reading all visible dialogue and skipping verified voiced lines. Text-only story dialogue keeps reading. Visible tutorial instructions repeat every 20 seconds.\r\n\r\nJessica Tegner and the Sparking Zero Access contributors built the earlier reader that inspired this work.",
+      "description": "Sparking Instinct reads supported menus, character selection, training, controls, battle gauges, and story screens. Buu420 made the audio descriptions for the main opening and post-tutorial movie.\n\nRequires Windows x64 and Steam build 26908194 (game version 3023.022.004.013.016). The ZIP includes the native reader, narration, Reloaded II, and Prism. Amethyst setup reuses x64 .NET 9 Desktop Runtime 9.0.8 or a later .NET 9 patch. If needed, setup offers the Microsoft installer. Close the game before installing, updating, or uninstalling. Start the game from Steam or its desktop shortcut.\n\nF6 reads the screen. F7 and F8 review items. F9 switches between reading all visible dialogue and skipping verified voiced lines. Text-only story dialogue keeps reading. Visible tutorial instructions repeat every 20 seconds.\r\n\r\nJessica Tegner and the Sparking Zero Access contributors built the earlier reader that inspired this work.",
       "steamAppId": "1790600",
       "linuxSteamAppId": null,
       "exeName": "SparkingZERO.exe",
@@ -4932,6 +4932,34 @@
       }
     ],
     "dragon-ball-sparking-zero": [
+      {
+        "gameId": "dragon-ball-sparking-zero",
+        "pluginId": "buu420",
+        "version": "0.2.8",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/sparking-instinct/releases/download/v0.2.8/SparkingInstinct-0.2.8-Amethyst.zip",
+        "sha256": "85e2b3af4d278ca248b7d50ef5bc3e06f8341117869f86b3a16960324484fb91",
+        "changelogUrl": "https://github.com/buu420/sparking-instinct/releases/tag/v0.2.8",
+        "notes": "Restores support for Steam build 26908194. Updates native startup, fighter selection, and battle HUD player-side mapping.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "dragon-ball-sparking-zero",
+        "pluginId": "buu420",
+        "version": "0.2.8",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/sparking-instinct/releases/download/v0.2.8/SparkingInstinct-0.2.8-Amethyst.zip",
+        "sha256": "85e2b3af4d278ca248b7d50ef5bc3e06f8341117869f86b3a16960324484fb91",
+        "changelogUrl": "https://github.com/buu420/sparking-instinct/releases/tag/v0.2.8",
+        "notes": "Restores support for Steam build 26908194. Updates native startup, fighter selection, and battle HUD player-side mapping.",
+        "compatibility": null,
+        "patreon": null
+      },
       {
         "gameId": "dragon-ball-sparking-zero",
         "pluginId": "buu420",
