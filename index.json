@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-03T19:59:35.5475862Z",
+  "generatedAt": "2026-12-04T06:06:49.1706056Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -250,7 +250,7 @@
       "gameId": "final-fantasy-ix",
       "displayName": "Final Fantasy IX",
       "modName": "Echos of Gaia (Beta)",
-      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.41 improves Oeilvert Story navigation and adds support for hidden pickups, inspections and chest approaches. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
+      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.42 adds turn and catch cues, countdown speech and scale feedback to Cid\u0027s Desert Palace minigames. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
       "steamAppId": "377840",
       "linuxSteamAppId": null,
       "exeName": "FF9_Launcher.exe",
@@ -4851,6 +4851,20 @@
         "sha256": "d02dec5e3c30246512f2d0fedb579f44152c55e38bc66648dd7a1594b72552c7",
         "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.41",
         "notes": "Improves Oeilvert Story routes and adds reviewed hidden pickups, inspections and chest approaches.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-ix",
+        "pluginId": "buu420",
+        "version": "0.1.42",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/echos-of-gaia/releases/download/v0.1.42/EchosOfGaia-v0.1.42-beta-amm.zip",
+        "sha256": "cd88224abe7cbda5f97e8d5aefdeb8b17e5127f2f84e60c1f9c770847ff01c56",
+        "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.42",
+        "notes": "Adds Hedgehog Pie turn cues, countdown speech and scale feedback to Cid\u0027s Desert Palace minigames.",
         "compatibility": null,
         "patreon": null
       }
