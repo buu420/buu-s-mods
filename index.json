@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-04T06:43:28.2699132Z",
+  "generatedAt": "2026-12-04T23:02:07.169651Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -739,6 +739,20 @@
   ],
   "releasesByGameId": {
     "ffviiold": [
+      {
+        "gameId": "ffviiold",
+        "pluginId": "buu420",
+        "version": "1.0.6",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/blind-soldier/releases/download/v1.0.6/ffviiold-v1.0.6-amm.zip",
+        "sha256": "331d8affca512b26593d17d1b15e68a95db73cfa508988b42137e063c1bd4cf0",
+        "changelogUrl": "https://github.com/buu420/blind-soldier/releases/tag/v1.0.6",
+        "notes": "Fixes Fort Condor\u0027s battlefield and order destination cursor shortcut on native Steam 2026.",
+        "compatibility": null,
+        "patreon": null
+      },
       {
         "gameId": "ffviiold",
         "pluginId": "buu420",
@@ -2211,6 +2225,20 @@
       }
     ],
     "ffviinew": [
+      {
+        "gameId": "ffviinew",
+        "pluginId": "buu420",
+        "version": "1.0.6",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/blind-soldier/releases/download/v1.0.6/ffviinew-v1.0.6-amm.zip",
+        "sha256": "45513e548818407ec2faaa575423368a6cc1a15be5eb7d108104c24d55afb694",
+        "changelogUrl": "https://github.com/buu420/blind-soldier/releases/tag/v1.0.6",
+        "notes": "Fixes Fort Condor\u0027s battlefield and order destination cursor shortcut on native Steam 2026.",
+        "compatibility": null,
+        "patreon": null
+      },
       {
         "gameId": "ffviinew",
         "pluginId": "buu420",
