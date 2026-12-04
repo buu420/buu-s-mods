@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-04T06:06:49.1706056Z",
+  "generatedAt": "2026-12-04T06:43:28.2699132Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -692,6 +692,43 @@
         "what": "Check the Steam executable, the x64 .NET 9 Desktop Runtime, and any existing dinput8.dll.",
         "why": "Soul Guide needs the supported game build and runtime. A different startup proxy uses the same file path.",
         "modifies": "Reads the game folder and installed runtime. It makes no changes.",
+        "installToGameFolder": false,
+        "runOnUpdate": true,
+        "runFromGameFolder": false
+      },
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
+    },
+    {
+      "gameId": "mmbnvi",
+      "displayName": "Mega Man Battle Network Legacy Collection Vol. 2",
+      "modName": "Navi Relay",
+      "description": "Navi Relay adds screen reader speech, directional audio, and navigation to Mega Man Battle Network. This Windows beta covers Battle Network 6 Cybeast Gregar and Falzar and the Volume 2 collection menus. It targets the English Steam game.\n\nHear supported menus, dialogue, battle information, and navigation targets. While exploring, hold LT and use the D-pad to browse targets. Keep holding LT and click the left stick to start a route or the right stick to toggle auto-walk. Hold LT and press X to toggle spoken route guidance or Y to repeat a direction.\n\nIf you have an older Amethyst BN6 install, uninstall it through the manager before installing Navi Relay from Buu420. A manual Windows ZIP is available for custom Chaudloader configurations.\n\nOriginal BN6 mod by Amethyst. Navi Relay is maintained by Buu420.",
+      "steamAppId": "1798020",
+      "linuxSteamAppId": null,
+      "exeName": "exe/MMBN_LC2.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [
+        "screen-reader",
+        "controller",
+        "navigation",
+        "audio-cues"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": {
+        "executable": "files/scripts/Check-NaviRelayInstall.ps1",
+        "needsAdmin": false,
+        "failureFatal": true,
+        "what": "Check the Steam game build, existing loader files, and Chaudloader settings.",
+        "why": "The mod targets a specific game build. The check catches loader conflicts and custom settings before files are copied.",
+        "modifies": "None. The checks are read-only.",
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
@@ -5495,6 +5532,22 @@
         "sha256": "b8a3e163f9759e7e66595bc89aac0778126908c7930f26c484d363f24ad9fce1",
         "changelogUrl": "https://github.com/buu420/soul-guide/releases/tag/v0.1.0",
         "notes": "Soul Guide adds screen reader speech, combat cues, and audio description to Soulcalibur VI on Steam.\n\n- Read supported menus, character selection, Creation presets, Training move lists, and setup dialogs.\n- Follow Libra of Soul\u2019s map, mission conditions, dialogue choices, tutorial objectives, and rewards. Press **F8** to review the current caption or visible lesson progress.\n- Hear the current Arcade matchup, both fighters\u2019 health, distance beeps, and side changes. Use **F6** and **F9** to toggle the two cues independently.\n- Play four included audio description tracks in game, including the English Soul Chronicle prologue. The narration uses gaps in the game\u2019s original speech.\n\nThis first public beta targets 64-bit Windows and the Steam build **7575299** (in-game version **02.31.01**). Use English game text and the Microsoft x64 **.NET 9 Desktop Runtime** (9.0.8 or a newer 9.0 patch). [Microsoft download](https://dotnet.microsoft.com/download/dotnet/9.0)\n\nIn Amethyst, refresh the **buu420** source and choose the **Soul Guide 0.1.0 Beta** release for Soulcalibur VI. For manual installation, download **SoulGuide-0.1.0-Windows.zip** and read **Start Here.txt**. The reader, loader, and all four description tracks are included in both packages. Start your screen reader before using Steam\u2019s normal Play button.\n\nLive testing of the underlying tester build covered the opening of Libra of Soul through Chapter 1, Creation, and consecutive Arcade matchups. Later missions and some movies still need playtesting. [Report a problem](https://github.com/buu420/soul-guide/issues)\n",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
+    "mmbnvi": [
+      {
+        "gameId": "mmbnvi",
+        "pluginId": "buu420",
+        "version": "0.39.1",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/navi-relay/releases/download/v0.39.1/NaviRelay-0.39.1-Amethyst.zip",
+        "sha256": "7446b3bdad82c5cf0ea7f2cefa16d5ae6d6d737b53343e0d20161758f7b37a2f",
+        "changelogUrl": "https://github.com/buu420/navi-relay/releases/tag/v0.39.1",
+        "notes": "English Windows Steam beta for Battle Network 6 Gregar and Falzar. Includes dialogue, startup, and navigation fixes.",
         "compatibility": null,
         "patreon": null
       }
