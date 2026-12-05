@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-05T02:57:35.1032641Z",
+  "generatedAt": "2026-12-05T06:26:21.0633485Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -250,7 +250,7 @@
       "gameId": "final-fantasy-ix",
       "displayName": "Final Fantasy IX",
       "modName": "Echos of Gaia (Beta)",
-      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.42 adds turn and catch cues, countdown speech and scale feedback to Cid\u0027s Desert Palace minigames. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
+      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.43 fixes Desert Palace navigation through the Fire Chamber doors, Stairwell and Library candle puzzle. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
       "steamAppId": "377840",
       "linuxSteamAppId": null,
       "exeName": "FF9_Launcher.exe",
@@ -4930,6 +4930,20 @@
         "sha256": "cd88224abe7cbda5f97e8d5aefdeb8b17e5127f2f84e60c1f9c770847ff01c56",
         "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.42",
         "notes": "Adds Hedgehog Pie turn cues, countdown speech and scale feedback to Cid\u0027s Desert Palace minigames.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-ix",
+        "pluginId": "buu420",
+        "version": "0.1.43",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/echos-of-gaia/releases/download/v0.1.43/EchosOfGaia-v0.1.43-beta-amm.zip",
+        "sha256": "9b01e62d82e2dea92f185d04c4f5188c08ba07e037c0cf29c199a6ddd4e4b80c",
+        "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.43",
+        "notes": "Fixes the Desert Palace Fire Chamber doors, Stairwell routes and Library candle progression.",
         "compatibility": null,
         "patreon": null
       }
