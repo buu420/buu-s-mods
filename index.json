@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-04T23:02:07.169651Z",
+  "generatedAt": "2026-12-05T02:57:35.1032641Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5544,6 +5544,20 @@
         "sha256": "d5a5a62c5fc2d90e81eea82d0d2c6c18eb5acba5ad0c23a3452a8ae64236e6e5",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.85",
         "notes": "Water Shrine guidance across the basin stairs, floating crates, and lower lift.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.86",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.86/Visions-of-Grandshelt-0.2.86-Amethyst.zip",
+        "sha256": "bf3085ff8f3e76c321f79ef392eac5372846b67e16d909cfb64a4f43a93952c2",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.86",
+        "notes": "Shrine chest routes, F11 turn-order review, and focused party and recipient speech.",
         "compatibility": null,
         "patreon": null
       }
