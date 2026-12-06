@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-06T00:16:02.9979092Z",
+  "generatedAt": "2026-12-06T01:41:06.2701816Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -729,6 +729,42 @@
         "what": "Check the Steam game build, existing loader files, and Chaudloader settings.",
         "why": "The mod targets a specific game build. The check catches loader conflicts and custom settings before files are copied.",
         "modifies": "None. The checks are read-only.",
+        "installToGameFolder": false,
+        "runOnUpdate": true,
+        "runFromGameFolder": false
+      },
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
+    },
+    {
+      "gameId": "dissidia-final-fantasy-nt",
+      "displayName": "DISSIDIA FINAL FANTASY NT Free Edition",
+      "modName": "Bravery\u0027s Vision",
+      "description": "Bravery\u0027s Vision adds screen-reader speech and audio cues to Dissidia Final Fantasy NT. This first beta is for the Windows x64 Steam Free Edition build 4740933 with English game text.\n\nHear supported menus, tutorials, Sparring setup, the Briefing roster, Pause, and visible combat information. A directional target beacon and a separate wall-run cue have independent, saved volume controls under Options \u2192 Accessibility.\n\nPress F11 to repeat, Ctrl\u002BShift\u002BF11 to read the screen, or Ctrl\u002BF11 for help and target details. Start your screen reader, then launch from Steam.\n\nChoose 0.1.0 Beta to install. The package includes Prism, OpenAL Soft, and the wall-run sound. Sparring Customize can read placeholder symbols. Deeper Gauntlet, online and unlock-dependent routes need more testing.\n\n[Downloads and feedback](https://github.com/buu420/braverys-vision/releases/tag/v0.1.0)",
+      "steamAppId": "921590",
+      "linuxSteamAppId": null,
+      "exeName": "dffnt.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [
+        "accessibility",
+        "screen-reader",
+        "beta"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": {
+        "executable": "files/Accessibility/Tools/Test-BraverysVisionInstall.ps1",
+        "needsAdmin": false,
+        "failureFatal": true,
+        "what": "Check the supported Steam executable and existing loader and audio files.",
+        "why": "Bravery\u0027s Vision hooks one verified build and uses the game folder\u0027s DirectInput loader path.",
+        "modifies": "Reads the game folder and the list of running processes.",
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
@@ -5632,6 +5668,22 @@
         "sha256": "7446b3bdad82c5cf0ea7f2cefa16d5ae6d6d737b53343e0d20161758f7b37a2f",
         "changelogUrl": "https://github.com/buu420/navi-relay/releases/tag/v0.39.1",
         "notes": "English Windows Steam beta for Battle Network 6 Gregar and Falzar. Includes dialogue, startup, and navigation fixes.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
+    "dissidia-final-fantasy-nt": [
+      {
+        "gameId": "dissidia-final-fantasy-nt",
+        "pluginId": "buu420",
+        "version": "0.1.0",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/braverys-vision/releases/download/v0.1.0/BraverysVision-0.1.0-Amethyst.zip",
+        "sha256": "a3d6ca46ce1d06ca25d3d5b8095b383a012fc5e2f6b92b5cd72daf4e94f89e31",
+        "changelogUrl": "https://github.com/buu420/braverys-vision/releases/tag/v0.1.0",
+        "notes": "First public beta for Windows x64 Steam Free Edition build 4740933. English screen-reader speech, Sparring and Briefing, and separate volume controls for the target beacon and wall-run cue.",
         "compatibility": null,
         "patreon": null
       }
