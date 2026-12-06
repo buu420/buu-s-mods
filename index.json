@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-06T01:41:06.2701816Z",
+  "generatedAt": "2026-12-06T06:36:48.3823454Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5636,6 +5636,20 @@
         "sha256": "c8df2f80d57a80e749021820fb0b0200ffe989128501a827a5e3d76b94957db6",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.87",
         "notes": "Burning castle recovery, Rebel Hideout ladder, Mitra and Grandshelt routes, and Rain\u2019s house.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.88",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.88/Visions-of-Grandshelt-0.2.88-Amethyst.zip",
+        "sha256": "e44030793b5cbd3d7d070510e528690c9590ab65aec224a17468f667865c47bd",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.88",
+        "notes": "Restores the open king\u2019s chamber route after treasure detours and adds Colosseum lobby guidance and named league staff.",
         "compatibility": null,
         "patreon": null
       }
