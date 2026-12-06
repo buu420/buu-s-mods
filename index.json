@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-06T00:06:46.6903107Z",
+  "generatedAt": "2026-12-06T00:16:02.9979092Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -250,7 +250,7 @@
       "gameId": "final-fantasy-ix",
       "displayName": "Final Fantasy IX",
       "modName": "Echos of Gaia (Beta)",
-      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.43 fixes Desert Palace navigation through the Fire Chamber doors, Stairwell and Library candle puzzle. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
+      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.44 fixes the Desert Palace candle routes through the Library, Shadow Chamber and Palace Top Level. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
       "steamAppId": "377840",
       "linuxSteamAppId": null,
       "exeName": "FF9_Launcher.exe",
@@ -4944,6 +4944,20 @@
         "sha256": "9b01e62d82e2dea92f185d04c4f5188c08ba07e037c0cf29c199a6ddd4e4b80c",
         "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.43",
         "notes": "Fixes the Desert Palace Fire Chamber doors, Stairwell routes and Library candle progression.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-ix",
+        "pluginId": "buu420",
+        "version": "0.1.44",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/echos-of-gaia/releases/download/v0.1.44/EchosOfGaia-v0.1.44-beta-amm.zip",
+        "sha256": "24ee64260f09cb3de8305e4a4db33137690e0d6ae94cfdb4d5490765137b2eb2",
+        "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.44",
+        "notes": "Fixes the Desert Palace candle loop, routes between the Shadow Chamber landings, and recovery when the final candle is still unlit.",
         "compatibility": null,
         "patreon": null
       }
