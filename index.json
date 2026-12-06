@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-05T06:26:21.0633485Z",
+  "generatedAt": "2026-12-06T00:06:46.6903107Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5572,6 +5572,20 @@
         "sha256": "bf3085ff8f3e76c321f79ef392eac5372846b67e16d909cfb64a4f43a93952c2",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.86",
         "notes": "Shrine chest routes, F11 turn-order review, and focused party and recipient speech.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.87",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.87/Visions-of-Grandshelt-0.2.87-Amethyst.zip",
+        "sha256": "c8df2f80d57a80e749021820fb0b0200ffe989128501a827a5e3d76b94957db6",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.87",
+        "notes": "Burning castle recovery, Rebel Hideout ladder, Mitra and Grandshelt routes, and Rain\u2019s house.",
         "compatibility": null,
         "patreon": null
       }
