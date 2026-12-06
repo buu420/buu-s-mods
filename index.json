@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-06T06:36:48.3823454Z",
+  "generatedAt": "2026-12-06T09:49:56.1315913Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -250,7 +250,7 @@
       "gameId": "final-fantasy-ix",
       "displayName": "Final Fantasy IX",
       "modName": "Echos of Gaia (Beta)",
-      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.44 fixes the Desert Palace candle routes through the Library, Shadow Chamber and Palace Top Level. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
+      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.45 adds airship landings for Daguerreo and Ipsen\u0027s Castle and guides Story to the Conference Room in Lindblum Castle. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
       "steamAppId": "377840",
       "linuxSteamAppId": null,
       "exeName": "FF9_Launcher.exe",
@@ -4994,6 +4994,20 @@
         "sha256": "24ee64260f09cb3de8305e4a4db33137690e0d6ae94cfdb4d5490765137b2eb2",
         "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.44",
         "notes": "Fixes the Desert Palace candle loop, routes between the Shadow Chamber landings, and recovery when the final candle is still unlit.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-ix",
+        "pluginId": "buu420",
+        "version": "0.1.45",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/echos-of-gaia/releases/download/v0.1.45/EchosOfGaia-v0.1.45-beta-amm.zip",
+        "sha256": "6782efd115fedeba5be801b4ccea888124b7b0e0534db6e55e88494c9de9a9f8",
+        "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.45",
+        "notes": "Adds Daguerreo and Ipsen\u2019s Castle airship landings, walkable approaches on foot, and the Conference Room Story route in Lindblum Castle.",
         "compatibility": null,
         "patreon": null
       }
