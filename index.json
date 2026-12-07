@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-07T19:11:06.4182031Z",
+  "generatedAt": "2026-12-07T20:48:44.7642854Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5692,6 +5692,20 @@
         "sha256": "f114da16648c3f6bc31b5aeb23aaa27eb2cede7b383fed5594cfabfcd48c9908",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.89",
         "notes": "Keeps Titan\u2019s Sealing Stone marker selectable through the desert detour and guides to the Gaia Hammer interaction.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.90",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.90/Visions-of-Grandshelt-0.2.90-Amethyst.zip",
+        "sha256": "9a80e65f86f9cbfdbfcb9ecd9155decf9a0ab51eae25f20de082d735a13caca8",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.90",
+        "notes": "Adds current pedestal directions in the Weapons Factory, equipped labels and stat comparisons, and narrow-ramp auto-walk fixes.",
         "compatibility": null,
         "patreon": null
       }
