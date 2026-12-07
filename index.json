@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-06T09:49:56.1315913Z",
+  "generatedAt": "2026-12-07T03:29:11.4490131Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5664,6 +5664,20 @@
         "sha256": "e44030793b5cbd3d7d070510e528690c9590ab65aec224a17468f667865c47bd",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.88",
         "notes": "Restores the open king\u2019s chamber route after treasure detours and adds Colosseum lobby guidance and named league staff.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.89",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.89/Visions-of-Grandshelt-0.2.89-Amethyst.zip",
+        "sha256": "f114da16648c3f6bc31b5aeb23aaa27eb2cede7b383fed5594cfabfcd48c9908",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.89",
+        "notes": "Keeps Titan\u2019s Sealing Stone marker selectable through the desert detour and guides to the Gaia Hammer interaction.",
         "compatibility": null,
         "patreon": null
       }
