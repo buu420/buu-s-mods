@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-07T20:48:44.7642854Z",
+  "generatedAt": "2026-12-07T22:31:56.0140012Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -250,7 +250,7 @@
       "gameId": "final-fantasy-ix",
       "displayName": "Final Fantasy IX",
       "modName": "Echos of Gaia (Beta)",
-      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.46 guides the return after Taharka in Ipsen\u0027s Castle with reachable ladders, climb directions, prompts to get off, and the route out to the party. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
+      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.47 guides the Hilda Garde III to the active elemental shrine and announces when the airship entrance prompt is ready. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
       "steamAppId": "377840",
       "linuxSteamAppId": null,
       "exeName": "FF9_Launcher.exe",
@@ -5022,6 +5022,20 @@
         "sha256": "84e99cecda6e51373671a3ff40985223ce453ee989ceac0a386f74b934b6dd79",
         "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.46",
         "notes": "Fixes the return through Ipsen\u2019s Castle after Taharka, with ladder directions, get-off cues, and routes through the front doors to the party.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-ix",
+        "pluginId": "buu420",
+        "version": "0.1.47",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/echos-of-gaia/releases/download/v0.1.47/EchosOfGaia-v0.1.47-beta-amm.zip",
+        "sha256": "d653b03c4307341e96e2299392238785f0b8c57a20edcdcf9aa81f46e0f0584e",
+        "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.47",
+        "notes": "The Hilda Garde III can now follow the active elemental shrine from Story or Towns, and travel stops at the native Cancel prompt.",
         "compatibility": null,
         "patreon": null
       }
