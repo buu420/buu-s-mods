@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-07T22:31:56.0140012Z",
+  "generatedAt": "2026-12-08T22:21:46.8863405Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -740,7 +740,7 @@
       "gameId": "dissidia-final-fantasy-nt",
       "displayName": "DISSIDIA FINAL FANTASY NT Free Edition",
       "modName": "Bravery\u0027s Vision",
-      "description": "Bravery\u0027s Vision adds screen-reader speech and audio cues to Dissidia Final Fantasy NT. This first beta is for the Windows x64 Steam Free Edition build 4740933 with English game text.\n\nHear supported menus, tutorials, Sparring setup, the Briefing roster, Pause, and visible combat information. A directional target beacon and a separate wall-run cue have independent, saved volume controls under Options \u2192 Accessibility.\n\nPress F11 to repeat, Ctrl\u002BShift\u002BF11 to read the screen, or Ctrl\u002BF11 for help and target details. Start your screen reader, then launch from Steam.\n\nChoose 0.1.0 Beta to install. The package includes Prism, OpenAL Soft, and the wall-run sound. Sparring Customize can read placeholder symbols. Deeper Gauntlet, online and unlock-dependent routes need more testing.\n\n[Downloads and feedback](https://github.com/buu420/braverys-vision/releases/tag/v0.1.0)",
+      "description": "Bravery\u0027s Vision adds screen-reader speech and audio cues to Dissidia Final Fantasy NT. This beta is for the Windows x64 Steam Free Edition build 4740933 with English game text.\n\nFirst launch reads the language choices and save notices, the first summonstone and its reveal, and all three Player Name pages.\n\nHear supported menus, tutorials, Sparring setup, the Briefing roster, Pause, and visible combat information. A directional target beacon and a separate wall-run cue have independent, saved volume controls under Options \u2192 Accessibility.\n\nPress F11 to repeat, Ctrl\u002BShift\u002BF11 to read the screen, or Ctrl\u002BF11 for help and target details. Start your screen reader, then launch from Steam.\n\nChoose 0.1.1 Beta to install. The package includes Prism, OpenAL Soft, and the wall-run sound. Sparring Customize can read placeholder symbols. Deeper Gauntlet, online and unlock-dependent routes need more testing.\n\n[Downloads and feedback](https://github.com/buu420/braverys-vision/releases/tag/v0.1.1)",
       "steamAppId": "921590",
       "linuxSteamAppId": null,
       "exeName": "dffnt.exe",
@@ -5768,6 +5768,20 @@
         "sha256": "a3d6ca46ce1d06ca25d3d5b8095b383a012fc5e2f6b92b5cd72daf4e94f89e31",
         "changelogUrl": "https://github.com/buu420/braverys-vision/releases/tag/v0.1.0",
         "notes": "First public beta for Windows x64 Steam Free Edition build 4740933. English screen-reader speech, Sparring and Briefing, and separate volume controls for the target beacon and wall-run cue.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "dissidia-final-fantasy-nt",
+        "pluginId": "buu420",
+        "version": "0.1.1",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/braverys-vision/releases/download/v0.1.1/BraverysVision-0.1.1-Amethyst.zip",
+        "sha256": "b25d0ca3a6b916168cc4b9316e526fbf4c4edf99606f1c3d132d3d375e0879a9",
+        "changelogUrl": "https://github.com/buu420/braverys-vision/releases/tag/v0.1.1",
+        "notes": "First-launch narration for language choices, setup confirmation and saving, summonstone selection and reveal, and all three Player Name pages. Windows x64 Steam Free Edition build 4740933 with English game text.",
         "compatibility": null,
         "patreon": null
       }
