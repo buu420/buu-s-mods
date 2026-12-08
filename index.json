@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-08T22:43:11.7086193Z",
+  "generatedAt": "2026-12-08T23:49:57.6000311Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5734,6 +5734,20 @@
         "sha256": "7e72cffab45ee5d5047d1996d9bfe27d1acf821bed6ab73a06afbdf9fba2cfef",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.91",
         "notes": "Adds map markers and beacon guidance during airship flight, a landing cue, the Zoldaad Esper approach, and clearer shop speech.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.92",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.92/Visions-of-Grandshelt-0.2.92-Amethyst.zip",
+        "sha256": "19778a185b6c7428155d25b43b2b3dc22c7c120991c399d70f57b95e11d3673b",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.92",
+        "notes": "Reduces repeated ground and reader checks, renews auto-walk routes after slow turn checks, rotates logs, and translates Factory prompts.",
         "compatibility": null,
         "patreon": null
       }
