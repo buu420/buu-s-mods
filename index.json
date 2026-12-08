@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-08T22:21:46.8863405Z",
+  "generatedAt": "2026-12-08T22:43:11.7086193Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5720,6 +5720,20 @@
         "sha256": "9a80e65f86f9cbfdbfcb9ecd9155decf9a0ab51eae25f20de082d735a13caca8",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.90",
         "notes": "Adds current pedestal directions in the Weapons Factory, equipped labels and stat comparisons, and narrow-ramp auto-walk fixes.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.91",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.91/Visions-of-Grandshelt-0.2.91-Amethyst.zip",
+        "sha256": "7e72cffab45ee5d5047d1996d9bfe27d1acf821bed6ab73a06afbdf9fba2cfef",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.91",
+        "notes": "Adds map markers and beacon guidance during airship flight, a landing cue, the Zoldaad Esper approach, and clearer shop speech.",
         "compatibility": null,
         "patreon": null
       }
