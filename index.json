@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-09T16:05:09.630485Z",
+  "generatedAt": "2026-12-09T23:20:26.7335364Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5762,6 +5762,20 @@
         "sha256": "ad7e42c3faef40b2cd0b693dc63ff0d6229407bec48d2b86c00ad2ae1c43a9ef",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.93",
         "notes": "Fixes routes in Mysidia and Victoria\u0027s Shrine and resumes the Story beacon after battle.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.94",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.94/Visions-of-Grandshelt-0.2.94-Amethyst.zip",
+        "sha256": "eb5ec6dfbb3c6d796123540baeb034c78ca24b5462d025226705db4cf3fb8d50",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.94",
+        "notes": "Restores Story guidance and both guardian approaches in the Nameless Ruins, including auto-walk up the inner ramp.",
         "compatibility": null,
         "patreon": null
       }
