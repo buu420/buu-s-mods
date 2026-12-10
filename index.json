@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-10T19:48:10.6050669Z",
+  "generatedAt": "2026-12-10T20:06:21.9665141Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5846,6 +5846,20 @@
         "sha256": "1520d951b8b491069cf5dcc61864559dd450b8c199744f4409802a4feafd66a4",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.96",
         "notes": "Restores Visions of Grandshelt after the Steam update to game version 1.0.2.0 (build 27109489).",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.97",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.97/Visions-of-Grandshelt-0.2.97-Amethyst.zip",
+        "sha256": "d1c310445fabd8d833c500caa025377448ef0b2d59448225107d470c5cf02700",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.97",
+        "notes": "Fixes Side Quests directions, beacon guidance and auto-walk to the sandworm hunting area in Mechabo Evolved.",
         "compatibility": null,
         "patreon": null
       }
