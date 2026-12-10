@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-09T23:20:26.7335364Z",
+  "generatedAt": "2026-12-10T07:16:57.8847738Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5776,6 +5776,20 @@
         "sha256": "eb5ec6dfbb3c6d796123540baeb034c78ca24b5462d025226705db4cf3fb8d50",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.94",
         "notes": "Restores Story guidance and both guardian approaches in the Nameless Ruins, including auto-walk up the inner ramp.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.95",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.95/Visions-of-Grandshelt-0.2.95-Amethyst.zip",
+        "sha256": "2abcc7924fc33f5cc8aff5d3bed47dac503fcf9251ba7df28389e3bb1a9d7326",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.95",
+        "notes": "Fixes The Call from Beyond navigation to all six Phantom Train passengers and through the passages between cars.",
         "compatibility": null,
         "patreon": null
       }
