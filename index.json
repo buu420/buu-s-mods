@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-10T13:46:49.2598117Z",
+  "generatedAt": "2026-12-10T14:19:48.0181087Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5804,6 +5804,20 @@
         "sha256": "2abcc7924fc33f5cc8aff5d3bed47dac503fcf9251ba7df28389e3bb1a9d7326",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.95",
         "notes": "Fixes The Call from Beyond navigation to all six Phantom Train passengers and through the passages between cars.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.96",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.96/Visions-of-Grandshelt-0.2.96-Amethyst.zip",
+        "sha256": "1520d951b8b491069cf5dcc61864559dd450b8c199744f4409802a4feafd66a4",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.96",
+        "notes": "Restores Visions of Grandshelt after the Steam update to game version 1.0.2.0 (build 27109489).",
         "compatibility": null,
         "patreon": null
       }
