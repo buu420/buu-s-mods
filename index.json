@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-10T14:19:48.0181087Z",
+  "generatedAt": "2026-12-10T19:48:10.6050669Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -775,6 +775,20 @@
   ],
   "releasesByGameId": {
     "ffviiold": [
+      {
+        "gameId": "ffviiold",
+        "pluginId": "buu420",
+        "version": "1.0.7",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/blind-soldier/releases/download/v1.0.7/ffviiold-v1.0.7-amm.zip",
+        "sha256": "0369e97a29c5697d786ed7dcd1e53544e3522793b3bfe7c2ef2f84efff17cfa9",
+        "changelogUrl": "https://github.com/buu420/blind-soldier/releases/tag/v1.0.7",
+        "notes": "Restores first reactor elevator guidance after a return upstairs. Steam 2026 choices pause recorded room descriptions.",
+        "compatibility": null,
+        "patreon": null
+      },
       {
         "gameId": "ffviiold",
         "pluginId": "buu420",
@@ -2261,6 +2275,20 @@
       }
     ],
     "ffviinew": [
+      {
+        "gameId": "ffviinew",
+        "pluginId": "buu420",
+        "version": "1.0.7",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/blind-soldier/releases/download/v1.0.7/ffviinew-v1.0.7-amm.zip",
+        "sha256": "f27c04c104d9e69f949e87eac26cbf4c118b1796d883ee8de7987d806159be6f",
+        "changelogUrl": "https://github.com/buu420/blind-soldier/releases/tag/v1.0.7",
+        "notes": "Restores first reactor elevator guidance after a return upstairs. Steam 2026 choices pause recorded room descriptions.",
+        "compatibility": null,
+        "patreon": null
+      },
       {
         "gameId": "ffviinew",
         "pluginId": "buu420",
