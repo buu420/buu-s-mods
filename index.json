@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-10T07:16:57.8847738Z",
+  "generatedAt": "2026-12-10T13:46:49.2598117Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -250,7 +250,7 @@
       "gameId": "final-fantasy-ix",
       "displayName": "Final Fantasy IX",
       "modName": "Echos of Gaia (Beta)",
-      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.47 guides the Hilda Garde III to the active elemental shrine and announces when the airship entrance prompt is ready. Includes the accessible launcher, double-click standalone installer and 608 narration recordings. Broader gameplay testing continues.",
+      "description": "Echos of Gaia adds screen reader support, field and world navigation, automatic walking, battle and menu speech, and optional audio descriptions to Windows Steam Final Fantasy IX. Beta 0.1.48 adds the Tower pickup route, directions through the Origin, auto-walk in the Crystal World, and descriptions for the two Iifa Tree ending sequences. It also reads the quit prompt and focused choice. Includes the accessible launcher, double-click standalone installer and 619 narration recordings. Broader gameplay testing continues.",
       "steamAppId": "377840",
       "linuxSteamAppId": null,
       "exeName": "FF9_Launcher.exe",
@@ -5036,6 +5036,20 @@
         "sha256": "d653b03c4307341e96e2299392238785f0b8c57a20edcdcf9aa81f46e0f0584e",
         "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.47",
         "notes": "The Hilda Garde III can now follow the active elemental shrine from Story or Towns, and travel stops at the native Cancel prompt.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-ix",
+        "pluginId": "buu420",
+        "version": "0.1.48",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/echos-of-gaia/releases/download/v0.1.48/EchosOfGaia-v0.1.48-beta-amm.zip",
+        "sha256": "9c2306d012ce4d49d29634385e1a62b3dbb69c14b72a357070fefded7b68d486",
+        "changelogUrl": "https://github.com/buu420/echos-of-gaia/releases/tag/v0.1.48",
+        "notes": "Makes the Tower pickup reachable in Memoria, adds Origin directions and Crystal World auto-walk, and covers both Iifa Tree ending sequences and quit speech.",
         "compatibility": null,
         "patreon": null
       }
