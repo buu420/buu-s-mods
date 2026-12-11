@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-10T20:06:21.9665141Z",
+  "generatedAt": "2026-12-11T06:15:49.1674442Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5860,6 +5860,20 @@
         "sha256": "d1c310445fabd8d833c500caa025377448ef0b2d59448225107d470c5cf02700",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.97",
         "notes": "Fixes Side Quests directions, beacon guidance and auto-walk to the sandworm hunting area in Mechabo Evolved.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.98",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.98/Visions-of-Grandshelt-0.2.98-Amethyst.zip",
+        "sha256": "7dd7051c90d8285b35c54469a1bd6464c02b612780128d4c7de53ab98b93c1e9",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.98",
+        "notes": "Reads displayed Vision finisher subtitles and adds a setting to repeat available Resonance and Limit Burst descriptions.",
         "compatibility": null,
         "patreon": null
       }
