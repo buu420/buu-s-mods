@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-11T20:17:06.5960911Z",
+  "generatedAt": "2026-12-11T23:14:28.7725851Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5902,6 +5902,20 @@
         "sha256": "faadbe1c994db96a1c31f87790f63711475af3e297721ca34f7c1a1d3e732f06",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.100",
         "notes": "Fixes Story guidance through the Arcane Library\u0027s lifts, all five Monster Tomes and the portal to the Forbidden Text Wing.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.101",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.101/Visions-of-Grandshelt-0.2.101-Amethyst.zip",
+        "sha256": "fef3c2bb1b7f4ff9c8688e63de358ffc3b52d0f5bcd2fe5864eb940c4c9f1ca0",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.101",
+        "notes": "Reads equipment comparisons, gil and Vision rewards, and guides Beyond the Blue through the Mobliz Shipyard lift.",
         "compatibility": null,
         "patreon": null
       }
