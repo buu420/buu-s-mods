@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-11T23:14:28.7725851Z",
+  "generatedAt": "2026-12-12T11:21:49.9916171Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5916,6 +5916,20 @@
         "sha256": "fef3c2bb1b7f4ff9c8688e63de358ffc3b52d0f5bcd2fe5864eb940c4c9f1ca0",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.101",
         "notes": "Reads equipment comparisons, gil and Vision rewards, and guides Beyond the Blue through the Mobliz Shipyard lift.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.102",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.102/Visions-of-Grandshelt-0.2.102-Amethyst.zip",
+        "sha256": "4b62a2b8f8f28aabb7144c8c9d79f32b9fcedb921dbc4444a0ccc67d6238c08b",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.102",
+        "notes": "Restores Story guidance from lower Mysidia to the Arcane Library, through Fina\u0027s psyche, and to the tower summit.",
         "compatibility": null,
         "patreon": null
       }
