@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-16T09:41:19.5391632Z",
+  "generatedAt": "2026-12-16T10:20:27.5735933Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6136,6 +6136,20 @@
         "sha256": "7f411cd62a2d23787647352ef0c0a03d717e5fdb27f4a1329e136436e34bade7",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.218",
         "notes": "First public beta for the English Windows Steam edition. Includes an accessible launcher, Prism speech, directional cues, optional auto-walk, battle party HP and status checks, and 399 recorded description clips. Use Game Options \u003E Accessibility to adjust settings. Close the game and launcher before installing. Requires the Windows x86 .NET 9 Runtime.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.219",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.219/WhispersOfBalamb-v0.1.219-beta-amm.zip",
+        "sha256": "1995353dd38a7f82825b3b82e87c3c00f6c80ff267d41edecf14ee91b20cc1eb",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.219",
+        "notes": "Adds Story for current interactions and the next exit on supported routes. From All targets, press Home or hold LT and tap D-pad Left. Use the usual target, beacon and auto-walk controls. People uses character names, roles and on-screen positions. Some locations still need player testing. Close the game and launcher before updating. Requires Windows x86 .NET 9 Runtime.",
         "compatibility": null,
         "patreon": null
       }
