@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-12T11:21:49.9916171Z",
+  "generatedAt": "2026-12-16T00:10:48.7332452Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -5930,6 +5930,20 @@
         "sha256": "4b62a2b8f8f28aabb7144c8c9d79f32b9fcedb921dbc4444a0ccc67d6238c08b",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.102",
         "notes": "Restores Story guidance from lower Mysidia to the Arcane Library, through Fina\u0027s psyche, and to the tower summit.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.103",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.103/Visions-of-Grandshelt-0.2.103-Amethyst.zip",
+        "sha256": "4411159d144e0c052a8520653817b7c8beb67612b787e2e1a60ba3ce5ff7db3c",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.103",
+        "notes": "Hear gear effects first and only the stats that change. Restores guidance to Gronoa, the Gaberada shops and inn, the Research Center Ruins, and both shrines.",
         "compatibility": null,
         "patreon": null
       }
