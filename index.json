@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-16T10:20:27.5735933Z",
+  "generatedAt": "2026-12-16T17:16:22.1020901Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6150,6 +6150,20 @@
         "sha256": "1995353dd38a7f82825b3b82e87c3c00f6c80ff267d41edecf14ee91b20cc1eb",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.219",
         "notes": "Adds Story for current interactions and the next exit on supported routes. From All targets, press Home or hold LT and tap D-pad Left. Use the usual target, beacon and auto-walk controls. People uses character names, roles and on-screen positions. Some locations still need player testing. Close the game and launcher before updating. Requires Windows x86 .NET 9 Runtime.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.220",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.220/WhispersOfBalamb-v0.1.220-beta-amm.zip",
+        "sha256": "2ca8e18beae7e145b4b8fe61c882c46f4d1375a14145dc4af0a85ec8199d3802",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.220",
+        "notes": "Fixes empty Story and Exits lists in Fire Cavern. All categories can find active, reachable targets across the current room. Nearby sounds stay local. The Garden tour skips the inactive directory cursor. Junction reads previously silent tabs and identifies GF levels. The log now records the version and first controller navigation command. Close the game and launcher before updating.",
         "compatibility": null,
         "patreon": null
       }
