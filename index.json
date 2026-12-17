@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-16T20:51:06.0428734Z",
+  "generatedAt": "2026-12-17T00:48:28.5732102Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6192,6 +6192,20 @@
         "sha256": "2ca8e18beae7e145b4b8fe61c882c46f4d1375a14145dc4af0a85ec8199d3802",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.220",
         "notes": "Fixes empty Story and Exits lists in Fire Cavern. All categories can find active, reachable targets across the current room. Nearby sounds stay local. The Garden tour skips the inactive directory cursor. Junction reads previously silent tabs and identifies GF levels. The log now records the version and first controller navigation command. Close the game and launcher before updating.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.221",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.221/WhispersOfBalamb-v0.1.221-beta-amm.zip",
+        "sha256": "04b7332d458218eaa7b8ef04a109f6815c0de38a7850875b735bb7b085b18fcf",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.221",
+        "notes": "World map navigation now finds reachable destinations in every direction on the loaded terrain. Outside Balamb Garden before the exam, choose Story and browse to Fire Cavern. LT plus the D-pad keeps working during camera zoom. Auto-walk stops when the game begins the exit transition. Nearby sounds stay local.",
         "compatibility": null,
         "patreon": null
       }
