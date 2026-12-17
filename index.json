@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-17T20:49:25.7666174Z",
+  "generatedAt": "2026-12-17T22:01:56.2758898Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6100,6 +6100,20 @@
         "sha256": "3fa51f49a90b445261a07c93f2f7b6dc6da4d5d94ff2a6d6e3a3e8876a1e8b19",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.106",
         "notes": "Try the optional Xbox vibration beacon. Tracked side quests stay available across detours. Fixes the route to El in Old Town and missing item names in long Sell lists.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.107",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.107/Visions-of-Grandshelt-0.2.107-Amethyst.zip",
+        "sha256": "d1a46ae3ec30147a30a66bca42bf9426efd026223a54ffed571e203ca37c2883",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.107",
+        "notes": "Improves Nichol\u2019s Duty, Beyond the Blue, Mechabo Evolved and Iron Splitter. Restores routes to Ayaka in Sian, adds clearer NPC names and reduces pauses in Mobliz Shipyard.",
         "compatibility": null,
         "patreon": null
       }
