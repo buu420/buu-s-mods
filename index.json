@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-17T03:44:54.942179Z",
+  "generatedAt": "2026-12-17T04:52:30.3356994Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6220,6 +6220,20 @@
         "sha256": "dc0c5ebd15bc0d4ee6510eed8eb61cdccab3015999031913bcddfc061c0501ad",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.222",
         "notes": "Adds direct DualSense and DualSense Edge navigation. Hold L2 and use the D-pad, Cross for guidance, Square for auto-walk and Circle to stop. Game Options \u003E Accessibility \u003E Speech language adds French, German, Italian, Spanish and Japanese mod speech and Prism descriptions. English recordings stay available. For Japanese speech, use the shared Western game engine and select \u65E5\u672C\u8A9E in Accessibility. The separate Japanese game engine is unsupported. Translations are in beta. Physical controller feedback is welcome.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.223",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.223/WhispersOfBalamb-v0.1.223-beta-amm.zip",
+        "sha256": "b58dd5013721556c6e83066dc568d1777ab5e1db39f7ed71c3b353cd88a1448d",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.223",
+        "notes": "Adds Polski under Game Options \u003E Accessibility \u003E Speech language. Polish mod prompts and all 399 descriptions use Prism. With English selected in the launcher, Game language recognizes the separately installed Balamb.pl Steam Remastered 1.0 translation. The mod reads Polish characters, text pairs and translated enemy names. The translation itself is a separate download.",
         "compatibility": null,
         "patreon": null
       }
