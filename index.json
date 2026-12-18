@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-18T14:11:52.5224316Z",
+  "generatedAt": "2026-12-18T14:15:25.8922329Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6128,6 +6128,20 @@
         "sha256": "08bf57af593c98c4caab96534b494c8cc04988e662317618c2b51025b289b7f0",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.108",
         "notes": "Adds spoken airship directions, distance and landing cues, plus optional Landing Spots in Dirnado and Mysidia. Fixes guidance to Amelia in Waterfall Way and routes for Errand\u2019s End and Victoria Revivified.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.110",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.110/Visions-of-Grandshelt-0.2.110-Amethyst.zip",
+        "sha256": "30de38f17897989428ad75c6e8600ff2a901822967a8e18a5f2d0d95bb6c153e",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.110",
+        "notes": "Restores guidance on the ice in the Village of Sunioo. Fixes beacon dropouts in the Wandering Lands, on Forest Path and near Mt. Reizan, plus backwards directions at the Sanctissimus Shrine lifts.",
         "compatibility": null,
         "patreon": null
       }
