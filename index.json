@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-18T05:40:29.9098689Z",
+  "generatedAt": "2026-12-18T14:11:52.5224316Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6304,6 +6304,20 @@
         "sha256": "5609236a40924393b139c53c957ce68926040779a85bcda9d3bb587c5dd0f329",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.225",
         "notes": "Story now guides the SeeD exam from the parking lot to Balamb, the pier, the deck and Dollet. Use the beacon for spoken directions while driving manually. Auto-walk follows stairs and turns, explains actions and stops after the selected exit.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.226",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.226/WhispersOfBalamb-v0.1.226-beta-amm.zip",
+        "sha256": "60cbf8319e34fe7aa5b6d9cb3280a3726d181ec01791ba5ef973143536beb030",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.226",
+        "notes": "Improves DualShock 4 Bluetooth detection and keeps duplicate navigation presses from moving Squall. Hold L2 to browse with the D-pad. The left stick still works for manual movement.",
         "compatibility": null,
         "patreon": null
       }
