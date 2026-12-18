@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-17T22:36:38.3292778Z",
+  "generatedAt": "2026-12-18T02:52:20.2356221Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6276,6 +6276,20 @@
         "sha256": "dd624252ec0dcc4d36ff3dca5ccce55a39a23491b1b71d397625cbada17e6685",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.224",
         "notes": "Fixes Story after the Fire Cavern through the dormitory and back to the lobby. Adds a sound on arrival and direct PS4 DualShock 4 navigation with L2. Improves short keyboard taps. With Num Lock on, use numpad 7 and 1 for categories and 9 and 3 for targets. Physical PS4 and keyboard testing is welcome.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.225",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.225/WhispersOfBalamb-v0.1.225-beta-amm.zip",
+        "sha256": "5609236a40924393b139c53c957ce68926040779a85bcda9d3bb587c5dd0f329",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.225",
+        "notes": "Story now guides the SeeD exam from the parking lot to Balamb, the pier, the deck and Dollet. Use the beacon for spoken directions while driving manually. Auto-walk follows stairs and turns, explains actions and stops after the selected exit.",
         "compatibility": null,
         "patreon": null
       }
