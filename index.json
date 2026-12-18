@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-18T02:52:20.2356221Z",
+  "generatedAt": "2026-12-18T05:40:29.9098689Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6114,6 +6114,20 @@
         "sha256": "d1a46ae3ec30147a30a66bca42bf9426efd026223a54ffed571e203ca37c2883",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.107",
         "notes": "Improves Nichol\u2019s Duty, Beyond the Blue, Mechabo Evolved and Iron Splitter. Restores routes to Ayaka in Sian, adds clearer NPC names and reduces pauses in Mobliz Shipyard.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.108",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.108/Visions-of-Grandshelt-0.2.108-Amethyst.zip",
+        "sha256": "08bf57af593c98c4caab96534b494c8cc04988e662317618c2b51025b289b7f0",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.108",
+        "notes": "Adds spoken airship directions, distance and landing cues, plus optional Landing Spots in Dirnado and Mysidia. Fixes guidance to Amelia in Waterfall Way and routes for Errand\u2019s End and Victoria Revivified.",
         "compatibility": null,
         "patreon": null
       }
