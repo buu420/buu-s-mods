@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-18T14:15:25.8922329Z",
+  "generatedAt": "2026-12-19T02:47:42.4048385Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6142,6 +6142,20 @@
         "sha256": "30de38f17897989428ad75c6e8600ff2a901822967a8e18a5f2d0d95bb6c153e",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.110",
         "notes": "Restores guidance on the ice in the Village of Sunioo. Fixes beacon dropouts in the Wandering Lands, on Forest Path and near Mt. Reizan, plus backwards directions at the Sanctissimus Shrine lifts.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.111",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.111/Visions-of-Grandshelt-0.2.111-Amethyst.zip",
+        "sha256": "1844c404cd416b4db0d847085779633407b44fd4a39187016d0cba610df74fa4",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.111",
+        "notes": "Destinations stays available while flying with the minimap hidden. Choose places the game marks as known or visited. If a marker disappears, the beacon explains why guidance stopped.",
         "compatibility": null,
         "patreon": null
       }
