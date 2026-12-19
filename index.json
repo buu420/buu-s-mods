@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-19T10:53:40.4698538Z",
+  "generatedAt": "2026-12-19T20:18:40.0492433Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6170,6 +6170,20 @@
         "sha256": "9c2a81829d8fade9bcf1c9521ea7a6cc74a3e49c631b07144a13722b26c2c0c4",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.112",
         "notes": "Track the moving moogles in Mog Tag. Get directions through Fina\u2019s Psyche after the tower and follow updated routes for Last Respite, Shimmering Reflections, Mysidia, Ever Blooming and Reunion, including the library save point.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.113",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.113/Visions-of-Grandshelt-0.2.113-Amethyst.zip",
+        "sha256": "83eef5fd45f56c3d8ec886e3a382a0df8623c684d901aa25ee57da4e7f5abc7f",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.113",
+        "notes": "Improves guidance to the broken sword and through the Nameless Ruins in Iron Splitter. Follow Story from the Veritas and Umbra through Fina\u2019s Psyche to the Battlefield. On the airship, follow the stairs to the weapon shop.",
         "compatibility": null,
         "patreon": null
       }
