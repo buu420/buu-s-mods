@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-19T20:48:50.7991875Z",
+  "generatedAt": "2026-12-19T21:07:33.4992185Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6388,6 +6388,20 @@
         "sha256": "60cbf8319e34fe7aa5b6d9cb3280a3726d181ec01791ba5ef973143536beb030",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.226",
         "notes": "Improves DualShock 4 Bluetooth detection and keeps duplicate navigation presses from moving Squall. Hold L2 to browse with the D-pad. The left stick still works for manual movement.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.227",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.227/WhispersOfBalamb-v0.1.227-beta-amm.zip",
+        "sha256": "b846c0510a7c16c491b314088486142ef7490039f4c3861edda1f745029db2e0",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.227",
+        "notes": "In Dollet, Story now guides you behind the cars, back to Seifer and on to the bridge. Prism reads area names and marks the selected GF ability. World navigation can keep distant entrances available. The SeeD car departure has two new descriptions.",
         "compatibility": null,
         "patreon": null
       }
