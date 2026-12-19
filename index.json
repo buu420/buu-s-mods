@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-19T20:18:40.0492433Z",
+  "generatedAt": "2026-12-19T20:48:50.7991875Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6184,6 +6184,20 @@
         "sha256": "83eef5fd45f56c3d8ec886e3a382a0df8623c684d901aa25ee57da4e7f5abc7f",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.113",
         "notes": "Improves guidance to the broken sword and through the Nameless Ruins in Iron Splitter. Follow Story from the Veritas and Umbra through Fina\u2019s Psyche to the Battlefield. On the airship, follow the stairs to the weapon shop.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.114",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.114/Visions-of-Grandshelt-0.2.114-Amethyst.zip",
+        "sha256": "5eb0174e67e56ab2a4816c994ea2551e8461a15614516d1e248816c2e8d85e42",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.114",
+        "notes": "Adds Linux speech through Orca, Speech Dispatcher or Spiel under Steam Proton. Use Proton 11 and start Orca before launching. The Linux manager sets up the bridges and launch option. Windows keeps its usual screen reader selection.",
         "compatibility": null,
         "patreon": null
       }
