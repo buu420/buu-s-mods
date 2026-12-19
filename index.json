@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-19T02:47:42.4048385Z",
+  "generatedAt": "2026-12-19T10:53:40.4698538Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6156,6 +6156,20 @@
         "sha256": "1844c404cd416b4db0d847085779633407b44fd4a39187016d0cba610df74fa4",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.111",
         "notes": "Destinations stays available while flying with the minimap hidden. Choose places the game marks as known or visited. If a marker disappears, the beacon explains why guidance stopped.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.112",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.112/Visions-of-Grandshelt-0.2.112-Amethyst.zip",
+        "sha256": "9c2a81829d8fade9bcf1c9521ea7a6cc74a3e49c631b07144a13722b26c2c0c4",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.112",
+        "notes": "Track the moving moogles in Mog Tag. Get directions through Fina\u2019s Psyche after the tower and follow updated routes for Last Respite, Shimmering Reflections, Mysidia, Ever Blooming and Reunion, including the library save point.",
         "compatibility": null,
         "patreon": null
       }
