@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-20T10:03:50.279131Z",
+  "generatedAt": "2026-12-20T18:21:43.784455Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6494,6 +6494,20 @@
         "sha256": "863a6d8f224030a255a4cb476e73377ee108da95b26319be91e66b356e865e16",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.228",
         "notes": "Auto-walk and beacon guidance now tell you to press Confirm when a selected draw point, person or other supported object is in reach. Garden\u2019s cafeteria counters stay paired with the right workers as the cast changes.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.229",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.229/WhispersOfBalamb-v0.1.229-beta-amm.zip",
+        "sha256": "05e417e647e48d0a9875c2adda8924f5b8254b93b72a34bafe6f14f7b767547f",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.229",
+        "notes": "Directional knocks and Prism prompts follow the Dollet escape, including both bridge turns. Story includes the mountain path after the tower fight. Battle selection speaks enemy names with the target list closed. Status reads Zell\u2019s Duel inputs and Squall\u2019s Limit Break settings and finishers.",
         "compatibility": null,
         "patreon": null
       }
