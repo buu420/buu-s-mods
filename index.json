@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-19T21:07:33.4992185Z",
+  "generatedAt": "2026-12-20T01:17:03.9102188Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6402,6 +6402,20 @@
         "sha256": "b846c0510a7c16c491b314088486142ef7490039f4c3861edda1f745029db2e0",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.227",
         "notes": "In Dollet, Story now guides you behind the cars, back to Seifer and on to the bridge. Prism reads area names and marks the selected GF ability. World navigation can keep distant entrances available. The SeeD car departure has two new descriptions.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.228",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.228/WhispersOfBalamb-v0.1.228-beta-amm.zip",
+        "sha256": "863a6d8f224030a255a4cb476e73377ee108da95b26319be91e66b356e865e16",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.228",
+        "notes": "Auto-walk and beacon guidance now tell you to press Confirm when a selected draw point, person or other supported object is in reach. Garden\u2019s cafeteria counters stay paired with the right workers as the cast changes.",
         "compatibility": null,
         "patreon": null
       }
