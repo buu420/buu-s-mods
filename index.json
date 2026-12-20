@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-20T18:21:43.784455Z",
+  "generatedAt": "2026-12-20T19:21:00.6799709Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6508,6 +6508,20 @@
         "sha256": "05e417e647e48d0a9875c2adda8924f5b8254b93b72a34bafe6f14f7b767547f",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.229",
         "notes": "Directional knocks and Prism prompts follow the Dollet escape, including both bridge turns. Story includes the mountain path after the tower fight. Battle selection speaks enemy names with the target list closed. Status reads Zell\u2019s Duel inputs and Squall\u2019s Limit Break settings and finishers.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.230",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.230/WhispersOfBalamb-v0.1.230-beta-amm.zip",
+        "sha256": "d173b2ea0ca334105477a377530940c8d17b653e93e4c9c70c590b0f13f09bfb",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.230",
+        "notes": "In the Dollet escape, select Downhill path in Story to auto-walk at walking speed. Select Central Square on the bridge to turn left at the first landing and right on the return jump. Manual movement cancels auto-walk. It stops at the next area as usual.",
         "compatibility": null,
         "patreon": null
       }
