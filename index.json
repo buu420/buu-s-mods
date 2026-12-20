@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-20T22:02:32.4713645Z",
+  "generatedAt": "2026-12-20T23:37:10.2752668Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -967,6 +967,20 @@
   ],
   "releasesByGameId": {
     "ffviiold": [
+      {
+        "gameId": "ffviiold",
+        "pluginId": "buu420",
+        "version": "1.0.8",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/blind-soldier/releases/download/v1.0.8/ffviiold-v1.0.8-amm.zip",
+        "sha256": "40aa573c7143236f1443f7b2d50885cbdfffea32b1fe8af7d91696c6e80abb85",
+        "changelogUrl": "https://github.com/buu420/blind-soldier/releases/tag/v1.0.8",
+        "notes": "Keeps story descriptions playing across movie starts and fixes a Steam 2026 cutoff at scene changes. Recording speed is unchanged.",
+        "compatibility": null,
+        "patreon": null
+      },
       {
         "gameId": "ffviiold",
         "pluginId": "buu420",
@@ -2467,6 +2481,20 @@
       }
     ],
     "ffviinew": [
+      {
+        "gameId": "ffviinew",
+        "pluginId": "buu420",
+        "version": "1.0.8",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/blind-soldier/releases/download/v1.0.8/ffviinew-v1.0.8-amm.zip",
+        "sha256": "89a33e949e1031a4cf8b82d9c90e694a3ea24b9b73e821e73e80345ce92835fa",
+        "changelogUrl": "https://github.com/buu420/blind-soldier/releases/tag/v1.0.8",
+        "notes": "Keeps story descriptions playing across movie starts and fixes a Steam 2026 cutoff at scene changes. Recording speed is unchanged.",
+        "compatibility": null,
+        "patreon": null
+      },
       {
         "gameId": "ffviinew",
         "pluginId": "buu420",
