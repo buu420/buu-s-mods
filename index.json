@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-20T01:17:03.9102188Z",
+  "generatedAt": "2026-12-20T10:03:50.279131Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -879,6 +879,84 @@
         "what": "Verify build 8131267, .NET, package integrity, and file ownership. Prepare the accessible launcher and Reloaded II profile from this installation.",
         "why": "The launcher is built locally so that your copy of the game supplies the original files. Amethyst can restore those files on uninstall.",
         "modifies": "Writes the generated launcher and profile only to temporary staging. Amethyst installs the launcher, mod files and portable profile. No saves or game settings are edited.",
+        "installToGameFolder": false,
+        "runOnUpdate": true,
+        "runFromGameFolder": false
+      },
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
+    },
+    {
+      "gameId": "tekken-7",
+      "displayName": "TEKKEN 7",
+      "modName": "Devil\u0027s Resonance (Beta)",
+      "description": "Devil\u0027s Resonance brings screen reader support and positional fight audio to TEKKEN 7. Prism reads menus, fighter and stage selection, move commands, subtitles and supported battle prompts. Hear the distance to your opponent, side changes and both health bars. Includes 697 English descriptions for startup, Story and the character episodes.\n\n## Installation\n\nClose Tekken 7. Use the English Windows Steam build 10546199. The mod needs the x64 .NET 9 Desktop Runtime, version 9.0.8 or later in the 9.0 series. A compact Reloaded-II loader is included. Use one installation method. Remove any conflicting dinput8.dll loader before installing.\n\n## First fight\n\nStart your screen reader and launch Tekken 7 from Steam. Choose Offline, then Practice. Press F8 to repeat speech and F7 for controls. From Options press F4 for Accessibility. Choose Wood click, Muted knock, Mellow tone or Classic beep. F9 plays your heartbeat and your opponent\u0027s ping. Higher pitch means more health. F6 cycles through Narrator, Prism and Off. F3 reviews the latest description.\n\n## Beta coverage\n\nOnline menu testing stopped before entering a match. Online play, lobbies and the Store are untested. Some image-only content, credits and unlock dialogs may be silent.",
+      "steamAppId": "389730",
+      "linuxSteamAppId": null,
+      "exeName": "TEKKEN 7.exe",
+      "linuxExeName": null,
+      "probeRules": [
+        {
+          "type": "fileExists",
+          "relativePath": "TEKKEN 7.exe"
+        },
+        {
+          "type": "fileExists",
+          "relativePath": "TekkenGame/Binaries/Win64/TekkenGame-Win64-Shipping.exe"
+        }
+      ],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [
+        {
+          "id": "dotnet-9-desktop-x64",
+          "type": "system",
+          "targetPlatforms": [
+            "windows"
+          ],
+          "minVersion": "9.0.8",
+          "check": {
+            "registryKey": "SOFTWARE\\dotnet\\Setup\\InstalledVersions\\x64\\sharedfx\\Microsoft.WindowsDesktop.App",
+            "registryValue": null,
+            "registryHive": null,
+            "registryView": null,
+            "filePath": null
+          },
+          "fix": {
+            "downloadUrl": "https://builds.dotnet.microsoft.com/dotnet/WindowsDesktop/9.0.23/windowsdesktop-runtime-9.0.23-win-x64.exe",
+            "bundledPath": null,
+            "autoInstall": {
+              "kind": "runInstaller",
+              "args": [
+                "/install",
+                "/quiet",
+                "/norestart"
+              ],
+              "needsAdmin": true,
+              "sha256": "eefb60bd0f3fb33c0787074cebc0467ffba32bcb01088613121649fc3bdb4a27"
+            },
+            "xlm": null
+          },
+          "required": true,
+          "isGameInstaller": false,
+          "versionDiscovery": null
+        }
+      ],
+      "tags": [
+        "accessibility",
+        "beta"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": {
+        "executable": "files/Prepare.ps1",
+        "needsAdmin": false,
+        "failureFatal": true,
+        "what": "Verify the game build, x64 .NET 9 Desktop Runtime and mod files. Check for conflicting loaders.",
+        "why": "The reader supports Steam build 10546199 and must leave other mods intact.",
+        "modifies": "This check only reads files. Amethyst installs the verified mod files and records them for removal. Saves and accessibility settings stay in place.",
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
@@ -6416,6 +6494,22 @@
         "sha256": "863a6d8f224030a255a4cb476e73377ee108da95b26319be91e66b356e865e16",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.228",
         "notes": "Auto-walk and beacon guidance now tell you to press Confirm when a selected draw point, person or other supported object is in reach. Garden\u2019s cafeteria counters stay paired with the right workers as the cast changes.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
+    "tekken-7": [
+      {
+        "gameId": "tekken-7",
+        "pluginId": "buu420",
+        "version": "0.4.3",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/devils-resonance/releases/download/v0.4.3/DevilsResonance-v0.4.3-beta-amm.zip",
+        "sha256": "4e5dc6f698c0a4000052d2b9457850106ddd00f951f9d657c965f7d2322d6666",
+        "changelogUrl": "https://github.com/buu420/devils-resonance/releases/tag/v0.4.3",
+        "notes": "First public beta for Windows Steam build 10546199. Screen reader menus, character and stage selection, move commands, positional fight audio, pitched health tones and 697 English scene descriptions. Press F4 in Options for Accessibility. Online matches are untested.",
         "compatibility": null,
         "patreon": null
       }
