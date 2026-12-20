@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-20T19:21:00.6799709Z",
+  "generatedAt": "2026-12-20T22:02:32.4713645Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6276,6 +6276,20 @@
         "sha256": "5eb0174e67e56ab2a4816c994ea2551e8461a15614516d1e248816c2e8d85e42",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.114",
         "notes": "Adds Linux speech through Orca, Speech Dispatcher or Spiel under Steam Proton. Use Proton 11 and start Orca before launching. The Linux manager sets up the bridges and launch option. Windows keeps its usual screen reader selection.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.115",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.115/Visions-of-Grandshelt-0.2.115-Amethyst.zip",
+        "sha256": "9ac6d7011c2532cb20ec889e89392ff5bf730fb2705cf04fdec08f7d814f7909",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.115",
+        "notes": "Mog Tag keeps the audio and vibration beacons on your chosen moogle as it moves. Auto-walk pauses for the tag. Press Interact when you hear \u0027Tag now\u0027. A missed tag resumes the chase, and a catch stops it. The timer is unchanged.",
         "compatibility": null,
         "patreon": null
       }
