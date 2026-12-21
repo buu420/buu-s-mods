@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-21T19:44:33.8851402Z",
+  "generatedAt": "2026-12-21T21:16:40.1295126Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -740,7 +740,7 @@
       "gameId": "dissidia-final-fantasy-nt",
       "displayName": "DISSIDIA FINAL FANTASY NT Free Edition",
       "modName": "Bravery\u0027s Vision",
-      "description": "Bravery\u0027s Vision adds screen-reader speech and audio cues to Dissidia Final Fantasy NT. This beta is for the Windows x64 Steam Free Edition build 4740933 with English game text.\n\nFirst launch reads the language choices and save notices, the first summonstone and its reveal, and all three Player Name pages.\n\nHear supported menus, tutorials, Sparring setup, the Briefing roster, Pause, and visible combat information. A directional target beacon and a separate wall-run cue have independent, saved volume controls under Options \u2192 Accessibility.\n\nPress F11 to repeat, Ctrl\u002BShift\u002BF11 to read the screen, or Ctrl\u002BF11 for help and target details. Start your screen reader, then launch from Steam.\n\nChoose 0.1.1 Beta to install. The package includes Prism, OpenAL Soft, and the wall-run sound. Sparring Customize can read placeholder symbols. Deeper Gauntlet, online and unlock-dependent routes need more testing.\n\n[Downloads and feedback](https://github.com/buu420/braverys-vision/releases/tag/v0.1.1)",
+      "description": "Bravery\u0027s Vision adds screen-reader speech and audio cues to Dissidia Final Fantasy NT. This beta is for the Windows x64 Steam Free Edition build 4740933 with English game text.\n\nIn 0.1.2, the Accessibility hint and volume sliders appear inside the game window. Please test opening Options and switching back with Alt\u002BTab in fullscreen.\n\nFirst launch reads the language choices and save notices, the first summonstone and its reveal, and all three Player Name pages.\n\nHear supported menus, tutorials, Sparring setup, the Briefing roster, Pause, and visible combat information. A directional target beacon and a separate wall-run cue have independent, saved volume controls under Options \u2192 Accessibility.\n\nPress F11 to repeat, Ctrl\u002BShift\u002BF11 to read the screen, or Ctrl\u002BF11 for help and target details. Start your screen reader, then launch from Steam.\n\nChoose 0.1.2 Beta to install. The package includes Prism, OpenAL Soft, and the wall-run sound. Sparring Customize can read placeholder symbols. Deeper Gauntlet, online and unlock-dependent routes need more testing.\n\n[Downloads and feedback](https://github.com/buu420/braverys-vision/releases/tag/v0.1.2)",
       "steamAppId": "921590",
       "linuxSteamAppId": null,
       "exeName": "dffnt.exe",
@@ -6380,6 +6380,20 @@
         "sha256": "b25d0ca3a6b916168cc4b9316e526fbf4c4edf99606f1c3d132d3d375e0879a9",
         "changelogUrl": "https://github.com/buu420/braverys-vision/releases/tag/v0.1.1",
         "notes": "First-launch narration for language choices, setup confirmation and saving, summonstone selection and reveal, and all three Player Name pages. Windows x64 Steam Free Edition build 4740933 with English game text.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "dissidia-final-fantasy-nt",
+        "pluginId": "buu420",
+        "version": "0.1.2",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/braverys-vision/releases/download/v0.1.2/BraverysVision-0.1.2-Amethyst.zip",
+        "sha256": "a8b03b876b8340bfaa6e25ed2a23a52b555b0e90cdaa6d00b547b1981c02b227",
+        "changelogUrl": "https://github.com/buu420/braverys-vision/releases/tag/v0.1.2",
+        "notes": "The Accessibility hint and volume sliders now draw inside the game window. Please test entering Options and switching away and back with Alt\u002BTab in fullscreen. Windows x64 Steam Free Edition build 4740933 with English game text.",
         "compatibility": null,
         "patreon": null
       }
