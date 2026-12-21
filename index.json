@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-20T23:37:10.2752668Z",
+  "generatedAt": "2026-12-21T13:54:15.0378603Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6564,6 +6564,20 @@
         "sha256": "d173b2ea0ca334105477a377530940c8d17b653e93e4c9c70c590b0f13f09bfb",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.230",
         "notes": "In the Dollet escape, select Downhill path in Story to auto-walk at walking speed. Select Central Square on the bridge to turn left at the first landing and right on the return jump. Manual movement cancels auto-walk. It stops at the next area as usual.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.231",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.231/WhispersOfBalamb-v0.1.231-beta-amm.zip",
+        "sha256": "61b670453d44e9363caeb252612addfd294ed59095e0bc6e779340fa232854fc",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.231",
+        "notes": "Beacon and auto-walk filter duplicate controller presses near NPCs. After the SeeD exam, follow Story to Squall\u0027s room, the bed, then back to Selphie after changing. Prism announces SeeD rank on the main menu and at Status.",
         "compatibility": null,
         "patreon": null
       }
