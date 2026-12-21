@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-21T21:57:00.1520319Z",
+  "generatedAt": "2026-12-21T23:24:47.4654488Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6650,6 +6650,20 @@
         "sha256": "4e5dc6f698c0a4000052d2b9457850106ddd00f951f9d657c965f7d2322d6666",
         "changelogUrl": "https://github.com/buu420/devils-resonance/releases/tag/v0.4.3",
         "notes": "First public beta for Windows Steam build 10546199. Screen reader menus, character and stage selection, move commands, positional fight audio, pitched health tones and 697 English scene descriptions. Press F4 in Options for Accessibility. Online matches are untested.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "tekken-7",
+        "pluginId": "buu420",
+        "version": "0.4.4",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/devils-resonance/releases/download/v0.4.4/DevilsResonance-v0.4.4-beta-amm.zip",
+        "sha256": "81c3cf4079fafdf2006b236421b6f0f9f61d8ea7d9b87109ddd60c861111c9b9",
+        "changelogUrl": "https://github.com/buu420/devils-resonance/releases/tag/v0.4.4",
+        "notes": "Fighter panning is on by default. Attacks, voices and footsteps follow both fighters and spread out as they move apart. Open Options, press F4, then Up once from Distance. Left and Right change strength, Confirm previews both sides and Off restores the usual mix. Tested in offline Practice. Online matches remain untested.",
         "compatibility": null,
         "patreon": null
       }
