@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-21T13:54:15.0378603Z",
+  "generatedAt": "2026-12-21T18:36:40.862665Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6578,6 +6578,20 @@
         "sha256": "61b670453d44e9363caeb252612addfd294ed59095e0bc6e779340fa232854fc",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.231",
         "notes": "Beacon and auto-walk filter duplicate controller presses near NPCs. After the SeeD exam, follow Story to Squall\u0027s room, the bed, then back to Selphie after changing. Prism announces SeeD rank on the main menu and at Status.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.232",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.232/WhispersOfBalamb-v0.1.232-beta-amm.zip",
+        "sha256": "9b03efe4c8b2d3eadb247fd1e910525f20e7b3ab188d22cd0886c624526f8bf6",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.232",
+        "notes": "Press R1 or RB on the high tone during Squall\u0027s normal attack. Gunblade timing tone starts on in Game Options \u003E Accessibility. From All targets on the world map, press Home twice or hold LT/L2 and tap D-pad Left twice for Regions. Browse terrain and area pairs, use your beacon or auto-walk on foot.",
         "compatibility": null,
         "patreon": null
       }
