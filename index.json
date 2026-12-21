@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-21T21:16:40.1295126Z",
+  "generatedAt": "2026-12-21T21:57:00.1520319Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6318,6 +6318,20 @@
         "sha256": "9ac6d7011c2532cb20ec889e89392ff5bf730fb2705cf04fdec08f7d814f7909",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.115",
         "notes": "Mog Tag keeps the audio and vibration beacons on your chosen moogle as it moves. Auto-walk pauses for the tag. Press Interact when you hear \u0027Tag now\u0027. A missed tag resumes the chase, and a catch stops it. The timer is unchanged.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.116",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.116/Visions-of-Grandshelt-0.2.116-Amethyst.zip",
+        "sha256": "719bdcfdc5377b9f12733d8244582edf1826a5116ff81015bea80d2041843f40",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.116",
+        "notes": "Find active Tablet Shards, navigate Dragon\u2019s Maw and browse Regions on the world map. Hear battle speed changes, shorter Vision narration and new descriptions for Limit Bursts, story scenes and credits. Most new story narration is English only.",
         "compatibility": null,
         "patreon": null
       }
