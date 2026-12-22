@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-22T20:06:15.917145Z",
+  "generatedAt": "2026-12-22T20:09:23.2107122Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6405,6 +6405,20 @@
         "sha256": "5e0505f3ba1e296050e3b0d9cd8cf11b2840cc5ed4b8d1e1bab2432df0b6e355",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.117",
         "notes": "Track the 13 Enterprise radar treasures, the Ifrit rumor and all 12 Chamber of Arms pedestals. Find quest givers, revealed Espers and previous encounter locations. Try direction-only guidance, improved routes and optional vibration cues, including USB DualSense support.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.118",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.118/Visions-of-Grandshelt-0.2.118-Amethyst.zip",
+        "sha256": "33b82f1d4937776a1a38359c922ccccf6f7e9785c62320bdf1a98459e8158d6b",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.118",
+        "notes": "Restores world map route checks and browsing order on foot and on a chocobo. The ground lists filter out unreachable exits and objects again. Airship navigation, quests, Regions and radar treasure guidance are unchanged.",
         "compatibility": null,
         "patreon": null
       }
