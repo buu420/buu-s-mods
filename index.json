@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-22T03:13:32.8648577Z",
+  "generatedAt": "2026-12-22T05:57:39.9900855Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6391,6 +6391,20 @@
         "sha256": "719bdcfdc5377b9f12733d8244582edf1826a5116ff81015bea80d2041843f40",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.116",
         "notes": "Find active Tablet Shards, navigate Dragon\u2019s Maw and browse Regions on the world map. Hear battle speed changes, shorter Vision narration and new descriptions for Limit Bursts, story scenes and credits. Most new story narration is English only.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.117",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.117/Visions-of-Grandshelt-0.2.117-Amethyst.zip",
+        "sha256": "5e0505f3ba1e296050e3b0d9cd8cf11b2840cc5ed4b8d1e1bab2432df0b6e355",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.117",
+        "notes": "Track the 13 Enterprise radar treasures, the Ifrit rumor and all 12 Chamber of Arms pedestals. Find quest givers, revealed Espers and previous encounter locations. Try direction-only guidance, improved routes and optional vibration cues, including USB DualSense support.",
         "compatibility": null,
         "patreon": null
       }
