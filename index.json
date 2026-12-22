@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-22T05:57:39.9900855Z",
+  "generatedAt": "2026-12-22T20:06:15.917145Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6755,6 +6755,20 @@
         "sha256": "81c3cf4079fafdf2006b236421b6f0f9f61d8ea7d9b87109ddd60c861111c9b9",
         "changelogUrl": "https://github.com/buu420/devils-resonance/releases/tag/v0.4.4",
         "notes": "Fighter panning is on by default. Attacks, voices and footsteps follow both fighters and spread out as they move apart. Open Options, press F4, then Up once from Distance. Left and Right change strength, Confirm previews both sides and Off restores the usual mix. Tested in offline Practice. Online matches remain untested.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "tekken-7",
+        "pluginId": "buu420",
+        "version": "0.4.5",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/devils-resonance/releases/download/v0.4.5/DevilsResonance-v0.4.5-beta-amm.zip",
+        "sha256": "b181612fed3e0e8c65cfc2303519e61e823e15ab45a463d738e3d0ace2542e66",
+        "changelogUrl": "https://github.com/buu420/devils-resonance/releases/tag/v0.4.5",
+        "notes": "Practice now reads both fighters in Simple Select, including the scrolling character lists, costumes, sides and confirmation rows. Stage Select announces your choice when you confirm and gives updates while you scroll. After a switch, F11 checks your side and F8 reads the damage panel. Tested in offline Practice.",
         "compatibility": null,
         "patreon": null
       }
