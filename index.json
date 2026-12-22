@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-21T23:24:47.4654488Z",
+  "generatedAt": "2026-12-21T23:55:15.5032921Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -776,10 +776,10 @@
       "gameId": "final-fantasy-viii-remastered",
       "displayName": "Final Fantasy VIII Remastered",
       "modName": "Whispers of Balamb (Beta)",
-      "description": "Whispers of Balamb adds screen reader access to the Steam launcher and English Windows version of Final Fantasy VIII Remastered. Prism reads dialogue, menus, battle commands, shops, save and load screens, and Triple Triad.\n\n## Getting started\n\nUse Steam build 8131267 with the language set to English. Close the game and launcher before installing. The game needs the Windows x86 .NET 9 Runtime even on 64-bit Windows. Start your screen reader, then launch the game normally from Steam.\n\n## Navigation\n\n- Home and End change category. Page Up and Page Down select a target.\n- Delete toggles manual beacon guidance. Shift \u002B Delete starts or stops auto-walk on foot. Move manually to take over.\n- Hold LT or L2. D-pad Left and Right change category. Up and Down select a target. A or Cross starts guidance. X or Square starts auto-walk. B or Circle stops it.\n- An automatic exit stops the walk in the next area. Use Confirm yourself to talk or interact.\n\n## Battle\n\nHold LT or L2 to hear health. Use D-pad Left and Right to change party member, Up for HP and Down for status effects.\n\n## Accessibility settings\n\nOpen the System Menu with Escape. Choose Game Options, then Accessibility at the bottom. Adjust beacon, notifications and descriptions or reset room and enemy narration. Includes 399 recorded clips across movies, credits, nine early rooms and five enemies. Some routes and menus still need player testing.\n\nUse one installation method. Amethyst backs up the original launcher and restores it when you uninstall.",
+      "description": "Whispers of Balamb adds screen reader access to the Steam launcher and Final Fantasy VIII Remastered on Windows and Linux through Proton. Prism reads dialogue, menus, battle commands, shops, save and load screens, and Triple Triad.\n\n## Getting started\n\nUse Steam build 8131267. Close the game and launcher before installing. Start your screen reader before launching the game from Steam.\n\nOn Windows, install the x86 .NET 9 Runtime even on 64-bit systems.\n\nOn Linux, use Accessibility Mod Manager 2.0.20 or newer and Linda. The manager selects the Proton package and installs the x86 runtime. Follow the [Linda setup instructions](https://github.com/buu420/whispers-of-balamb/blob/main/LINUX.md#install) for Steam game 1026680. This beta does not support Orca alone or Steam Deck.\n\n## Navigation\n\n- Home and End change category. Page Up and Page Down select a target.\n- Delete toggles manual beacon guidance. Shift \u002B Delete starts or stops auto-walk on foot. Move manually to take over.\n- Hold LT or L2. D-pad Left and Right change category. Up and Down select a target. A or Cross starts guidance. X or Square starts auto-walk. B or Circle stops it.\n- An automatic exit stops the walk in the next area. Use Confirm yourself to talk or interact.\n\n## Battle\n\nHold LT or L2 to hear health. Use D-pad Left and Right to change party member, Up for HP and Down for status effects.\n\n## Accessibility settings\n\nOpen the System Menu with Escape. Choose Game Options, then Accessibility at the bottom. Adjust beacon, notifications and descriptions or reset room and enemy narration. Includes 399 recorded clips across movies, credits, nine early rooms and five enemies. Some routes and menus still need player testing.\n\nUse one installation method. On Windows, Amethyst backs up the launcher and restores it when you uninstall. The Proton package leaves the launcher file unchanged.",
       "steamAppId": "1026680",
       "linuxSteamAppId": null,
-      "exeName": "FFVIII.exe",
+      "exeName": "FFVIII_LAUNCHER.exe",
       "linuxExeName": null,
       "probeRules": [
         {
@@ -6634,6 +6634,24 @@
         "sha256": "a08c0dd00ee9bdf30f836968c4465f5623760dacb9a52a866b3f769760e63eee",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.233",
         "notes": "Triple Triad separates both hands and the board, explains who played a captured card and who controls it now, and keeps hidden cards private. Magic, Junction, GF and similar lists read the selected name and quantity before the description.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.234",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.234/WhispersOfBalamb-v0.1.234-beta-proton.zip",
+          "sha256": "ce48d4a226138e42bc620d27b3784ec194aad23636b56ae7dbc9dff1c1c34c28"
+        },
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.234/WhispersOfBalamb-v0.1.234-beta-amm.zip",
+        "sha256": "f96c68b710e8e465493c5b2eefdc0f0a0eeb11a23d438f736a9161f28e294212",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.234",
+        "notes": "Adds Linux support through Steam Proton and Linda in a separate package by Lethal-Lawnmower. Use Accessibility Mod Manager 2.0.20 or newer and follow the Linux setup in the release notes. Windows keeps Prism 0.18.0 and the usual installer. Includes the Triple Triad and menu speech fixes from 0.1.233.",
         "compatibility": null,
         "patreon": null
       }
