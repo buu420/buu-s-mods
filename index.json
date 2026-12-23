@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-22T20:09:23.2107122Z",
+  "generatedAt": "2026-12-23T02:51:36.1723371Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6739,6 +6739,24 @@
         "sha256": "f96c68b710e8e465493c5b2eefdc0f0a0eeb11a23d438f736a9161f28e294212",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.234",
         "notes": "Adds Linux support through Steam Proton and Linda in a separate package by Lethal-Lawnmower. Use Accessibility Mod Manager 2.0.20 or newer and follow the Linux setup in the release notes. Windows keeps Prism 0.18.0 and the usual installer. Includes the Triple Triad and menu speech fixes from 0.1.233.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.235",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.235/WhispersOfBalamb-v0.1.235-beta-proton.zip",
+          "sha256": "74a2f6bc364fc0dac5a4278c857239ef6e1d2fc6491b39c48eaf4adea43ccf85"
+        },
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.235/WhispersOfBalamb-v0.1.235-beta-amm.zip",
+        "sha256": "d1925b75a198779c4d6e9068225f22567433cf4709e3910bd854b876136798dd",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.235",
+        "notes": "Story now guides you through the SeeD results and inauguration. Exits have clearer destination names and matching ones are numbered. The beacon tracks moving people while you steer. Auto-walk chases them to interaction range. Listen for \u201CCard now\u201D and press the card button yourself. Windows and Steam Proton packages included.",
         "compatibility": null,
         "patreon": null
       }
