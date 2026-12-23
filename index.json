@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-23T02:51:36.1723371Z",
+  "generatedAt": "2026-12-23T07:35:32.4840868Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6757,6 +6757,24 @@
         "sha256": "d1925b75a198779c4d6e9068225f22567433cf4709e3910bd854b876136798dd",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.235",
         "notes": "Story now guides you through the SeeD results and inauguration. Exits have clearer destination names and matching ones are numbered. The beacon tracks moving people while you steer. Auto-walk chases them to interaction range. Listen for \u201CCard now\u201D and press the card button yourself. Windows and Steam Proton packages included.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.236",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.236/WhispersOfBalamb-v0.1.236-beta-proton.zip",
+          "sha256": "5ec2cfe3c26dbf8f4a9f43af7e75a99c50ae9e73a092b5687b2b437139ed480c"
+        },
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.236/WhispersOfBalamb-v0.1.236-beta-amm.zip",
+        "sha256": "bee3c617ca7f0ab374c4c27d93196e68d74c282005ea7e3552e89cdabfa73c73",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.236",
+        "notes": "Auto-walk keeps pace with the running boy. Release LT or L2, then tap Card repeatedly when prompted. Story now guides you from Balamb station through the first Laguna dream, both pauses in Julia\u2019s room and the Timber rendezvous. Windows and Steam Proton beta.",
         "compatibility": null,
         "patreon": null
       }
