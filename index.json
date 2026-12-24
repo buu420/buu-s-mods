@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-23T18:49:51.3448058Z",
+  "generatedAt": "2026-12-24T02:23:54.8862897Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6433,6 +6433,20 @@
         "sha256": "1565ae72698a45afa26ef962f6b36131098ec55095dbea1ed4a2f5c9c540e523",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.119",
         "notes": "More Mog Tag and Even More Mog Tag now guide you to the correct portal and to spots where the faster moogles pass. Listen for Tag now and press the interaction button. Duggle\u2019s Objects list distinguishes both chests and includes the uncollected Tablet Shard.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.120",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.120/Visions-of-Grandshelt-0.2.120-Amethyst.zip",
+        "sha256": "892c6cb8740c51813de6516382a402c3764aa295dd3caf8512087f1f00edb297",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.120",
+        "notes": "Find the Ifrit researcher through the Zoldaad Inn entrance and follow the castle clues in The Shield of the Weak. Missed Tablet Shards and Arcane Library chests now give directions to intermediate stops. After a crossing or climb, restart guidance for the next part of the walk.",
         "compatibility": null,
         "patreon": null
       }
