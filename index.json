@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-24T22:40:26.1957993Z",
+  "generatedAt": "2026-12-24T23:39:39.6124051Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6883,6 +6883,24 @@
         "sha256": "bee3c617ca7f0ab374c4c27d93196e68d74c282005ea7e3552e89cdabfa73c73",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.236",
         "notes": "Auto-walk keeps pace with the running boy. Release LT or L2, then tap Card repeatedly when prompted. Story now guides you from Balamb station through the first Laguna dream, both pauses in Julia\u2019s room and the Timber rendezvous. Windows and Steam Proton beta.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.237",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.237/WhispersOfBalamb-v0.1.237-beta-proton.zip",
+          "sha256": "22beecdc562485553324ab25366eadaf8137295b50c4f8e43466877eafd554dc"
+        },
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.237/WhispersOfBalamb-v0.1.237-beta-amm.zip",
+        "sha256": "6cedf617994c81d845ba1dfaefffbf7ca2084b9d46084e1729006addaa5332ba",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.237",
+        "notes": "Timber train mission. Story leads to Watts and across the roofs. Hear each four-digit code together and again at entry. Low tones flag the blue guard and high tones flag the red guard. Use Rotate Camera Left at the first coupling or Rotate Camera Right at the second. Entry and climbing stay manual. Windows and Steam Proton beta.",
         "compatibility": null,
         "patreon": null
       }
