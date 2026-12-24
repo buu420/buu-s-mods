@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-24T02:23:54.8862897Z",
+  "generatedAt": "2026-12-24T22:26:46.4562102Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -974,6 +974,55 @@
         "runOnUpdate": true,
         "runFromGameFolder": false
       },
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
+    },
+    {
+      "gameId": "dragon-ball-z-budokai-trilogy",
+      "displayName": "Dragon Ball Z Budokai Trilogy",
+      "modName": "Ki Sense",
+      "description": "One accessible launcher for Budokai 1 HD, Budokai 2 and Budokai 3 HD. Choose a game with Up or Down and press Enter. F1 opens the setup guide. Screen reader support covers the launchers, supported menus and subtitles. Stereo beeps track distance. Pitch communicates both fighters\u0027 visible health and Ki.\n\nWindows x64, English. Install the launcher and mod together in a new writable folder. The compatible PC ports are included. Supply your own USA Xbox 360 Budokai HD Collection image for 1 and 3, or the separate USA PS2 Budokai 2 ISO for 2. Budokai 1 needs extracted files. You can play each game independently. Keep the bundled port versions.\n\nBudokai 1 reads visible tournament pairings and Special Beam Cannon rotation prompts. Budokai 2 supports Dragon World, skills, shops and save prompts. Budokai 3 has a Dragon Universe target picker and tracking beacon. In fights use F8 in 1 and 3, or F3 for health and Shift\u002BF3 for Ki in 2. Ctrl\u002BF12 toggles reading of confirmed voiced subtitles. Some later story and training screens need further testing.\n\nBuu420, based on BlindChallengerX\u0027s Budokai Access, NovaPowers\u0027 HD ports and OpenKai2. Speech uses Prism.",
+      "steamAppId": null,
+      "linuxSteamAppId": null,
+      "exeName": "Ki Sense.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [
+        {
+          "id": "ki-sense-launcher",
+          "type": "system",
+          "targetPlatforms": [
+            "windows"
+          ],
+          "minVersion": null,
+          "check": null,
+          "fix": {
+            "downloadUrl": "https://github.com/buu420/Ki-Sense/releases/download/v0.1.0/Ki-Sense-v0.1.0-Launcher.zip",
+            "bundledPath": null,
+            "autoInstall": {
+              "kind": "extractApp",
+              "sha256": "46f98e96a67f790e9fa803e1d9cc7f5b7eaaa252124a87ef86683be55f712481"
+            },
+            "xlm": null
+          },
+          "required": true,
+          "isGameInstaller": true,
+          "versionDiscovery": null
+        }
+      ],
+      "tags": [
+        "screen-reader",
+        "audio-cues",
+        "controller-support",
+        "beta"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
       "defaultPostInstall": null,
       "defaultPostUninstall": null
     }
@@ -6847,6 +6896,22 @@
         "sha256": "b181612fed3e0e8c65cfc2303519e61e823e15ab45a463d738e3d0ace2542e66",
         "changelogUrl": "https://github.com/buu420/devils-resonance/releases/tag/v0.4.5",
         "notes": "Practice now reads both fighters in Simple Select, including the scrolling character lists, costumes, sides and confirmation rows. Stage Select announces your choice when you confirm and gives updates while you scroll. After a switch, F11 checks your side and F8 reads the damage panel. Tested in offline Practice.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
+    "dragon-ball-z-budokai-trilogy": [
+      {
+        "gameId": "dragon-ball-z-budokai-trilogy",
+        "pluginId": "buu420",
+        "version": "0.1.0",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/Ki-Sense/releases/download/v0.1.0/Ki-Sense-v0.1.0-amm.zip",
+        "sha256": "18fee30e601f44efa15ebe6326a05c1fdba1b2178d9762991ee629f7af9ce8cd",
+        "changelogUrl": "https://github.com/buu420/Ki-Sense/releases/tag/v0.1.0",
+        "notes": "First Windows beta for Budokai 1 HD, 2 and 3 HD. Choose a new trilogy folder and let the manager install the picker and mod. Press Up or Down and Enter to choose a game or F1 for setup. Includes compatible ports, screen reader support, positional beeps and pitched health and Ki cues. Bring your own USA game images. Some story and training screens still need testing.",
         "compatibility": null,
         "patreon": null
       }
