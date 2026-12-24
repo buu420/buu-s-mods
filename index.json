@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-24T22:26:46.4562102Z",
+  "generatedAt": "2026-12-24T22:40:26.1957993Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -674,7 +674,7 @@
       "gameId": "soulcalibur-vi",
       "displayName": "SOULCALIBUR VI",
       "modName": "Soul Guide",
-      "description": "Soul Guide adds screen reader speech, combat cues, and audio description to Soulcalibur VI on Steam.\n\n- Read supported menus, character selection, Creation presets, Training move lists, and setup dialogs.\n- Follow Libra of Soul\u2019s map, mission conditions, dialogue choices, tutorial objectives, and rewards. Press **F8** to review the current caption or visible lesson progress.\n- Hear the current Arcade matchup, both fighters\u2019 health, distance beeps, and side changes. Use **F6** and **F9** to toggle the two cues independently.\n- Play four included audio description tracks in game, including the English Soul Chronicle prologue. The narration uses gaps in the game\u2019s original speech.\n\nThis first public beta targets 64-bit Windows and the Steam build **7575299** (in-game version **02.31.01**). Use English game text and the Microsoft x64 **.NET 9 Desktop Runtime** (9.0.8 or a newer 9.0 patch). [Microsoft download](https://dotnet.microsoft.com/download/dotnet/9.0)\n\nIn Amethyst, refresh the **buu420** source and choose the **Soul Guide 0.1.0 Beta** release for Soulcalibur VI. For manual installation, download **SoulGuide-0.1.0-Windows.zip** and read **Start Here.txt**. The reader, loader, and all four description tracks are included in both packages. Start your screen reader before using Steam\u2019s normal Play button.\n\nLive testing of the underlying tester build covered the opening of Libra of Soul through Chapter 1, Creation, and consecutive Arcade matchups. Later missions and some movies still need playtesting. [Report a problem](https://github.com/buu420/soul-guide/issues)\n",
+      "description": "Soul Guide adds screen reader speech, combat cues and four audio descriptions to Soulcalibur VI on Steam. Use English game text on build **7575299** (02.31.01).\n\n- Hear menus, character selection, Creation presets, colors, equipment, stickers, Training moves and button prompts.\n- In Casual Match, hear search results, room members, status changes, chat and visible controls. **F8** repeats the current screen.\n- Follow Libra of Soul missions, dialogue, Dojo objectives, opponents and rewards. **F7** reviews health, side and the visible opponent count. **F6** and **F9** toggle distance and side cues.\n- Listen to descriptions during the title, the English Soul Chronicle prologue and the Museum anniversary movie.\n\n**Windows** needs the [x64 .NET 9 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/9.0), version 9.0.8 or a newer 9.0 patch. Start your screen reader before playing.\n\n**Linux testers** should use the latest Amethyst with Proton 11 and start Orca before launching. The Linux manager prepares this same beta for Proton. [Manual installation and testing notes](https://github.com/buu420/soul-guide/blob/v0.1.1/docs/linux.md)\n\nFeedback on two-player Casual Match and in-game Proton speech is especially useful. [Report a problem](https://github.com/buu420/soul-guide/issues)",
       "steamAppId": "544750",
       "linuxSteamAppId": null,
       "exeName": "SoulcaliburVI/Binaries/Win64/SoulcaliburVI.exe",
@@ -700,7 +700,24 @@
         "what": "Check the Steam executable, the x64 .NET 9 Desktop Runtime, and any existing dinput8.dll.",
         "why": "Soul Guide needs the supported game build and runtime. A different startup proxy uses the same file path.",
         "modifies": "Reads the game folder and installed runtime. It makes no changes.",
-        "linuxChecks": null,
+        "linuxChecks": [
+          {
+            "type": "requiredFile",
+            "path": "SoulcaliburVI/Binaries/Win64/SoulcaliburVI.exe",
+            "sha256": [
+              "f8904e4b04bca3b47bc52a683f6190365d2eb89ee8f44f8072759e9c5e04a553"
+            ],
+            "message": "Soul Guide needs Soulcalibur VI Steam build 7575299, version 02.31.01."
+          },
+          {
+            "type": "absentOrMatches",
+            "path": "SoulcaliburVI/Binaries/Win64/dinput8.dll",
+            "sha256": [
+              "31997b992e861f0b096359837c5c908e0f067a1b59ca3f52fc41a36de44ad468"
+            ],
+            "message": "A different dinput8.dll is already installed. Back it up and resolve the loader conflict before installing Soul Guide."
+          }
+        ],
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
@@ -6512,6 +6529,20 @@
         "sha256": "b8a3e163f9759e7e66595bc89aac0778126908c7930f26c484d363f24ad9fce1",
         "changelogUrl": "https://github.com/buu420/soul-guide/releases/tag/v0.1.0",
         "notes": "Soul Guide adds screen reader speech, combat cues, and audio description to Soulcalibur VI on Steam.\n\n- Read supported menus, character selection, Creation presets, Training move lists, and setup dialogs.\n- Follow Libra of Soul\u2019s map, mission conditions, dialogue choices, tutorial objectives, and rewards. Press **F8** to review the current caption or visible lesson progress.\n- Hear the current Arcade matchup, both fighters\u2019 health, distance beeps, and side changes. Use **F6** and **F9** to toggle the two cues independently.\n- Play four included audio description tracks in game, including the English Soul Chronicle prologue. The narration uses gaps in the game\u2019s original speech.\n\nThis first public beta targets 64-bit Windows and the Steam build **7575299** (in-game version **02.31.01**). Use English game text and the Microsoft x64 **.NET 9 Desktop Runtime** (9.0.8 or a newer 9.0 patch). [Microsoft download](https://dotnet.microsoft.com/download/dotnet/9.0)\n\nIn Amethyst, refresh the **buu420** source and choose the **Soul Guide 0.1.0 Beta** release for Soulcalibur VI. For manual installation, download **SoulGuide-0.1.0-Windows.zip** and read **Start Here.txt**. The reader, loader, and all four description tracks are included in both packages. Start your screen reader before using Steam\u2019s normal Play button.\n\nLive testing of the underlying tester build covered the opening of Libra of Soul through Chapter 1, Creation, and consecutive Arcade matchups. Later missions and some movies still need playtesting. [Report a problem](https://github.com/buu420/soul-guide/issues)\n",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "soulcalibur-vi",
+        "pluginId": "buu420",
+        "version": "0.1.1",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/soul-guide/releases/download/v0.1.1/SoulGuide-0.1.1-Amethyst.zip",
+        "sha256": "603283c7e8871335857846e9e1bb3a8dfc2a55204ef046dabe27ad499a9b20a7",
+        "changelogUrl": "https://github.com/buu420/soul-guide/releases/tag/v0.1.1",
+        "notes": "Soul Guide 0.1.1 Beta adds Casual Match room speech, status changes, visible chat, character selection and combat cues. **F8** repeats the current room and controls.\n\nDrona\u2019s Dojo reads objectives beyond the attack tutorial and speaks directions with button combinations. Creation reads preset descriptions on focus and more DLC customization controls. Libra of Soul adds mission details, results and visible opponent counts.\n\nUse English game text on Steam build 7575299 (02.31.01). Windows requires the x64 .NET 9 Desktop Runtime, 9.0.8 or a newer 9.0 patch. For experimental Linux support, use the current Amethyst with Proton 11 and start Orca first. [Linux instructions](https://github.com/buu420/soul-guide/blob/v0.1.1/docs/linux.md)\n\nPlease test two-player Casual Match and audible speech under Steam Proton. [Report a problem](https://github.com/buu420/soul-guide/issues) with the screen, last action and what you heard.",
         "compatibility": null,
         "patreon": null
       }
