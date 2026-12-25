@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-24T23:39:39.6124051Z",
+  "generatedAt": "2026-12-25T00:28:41.3018327Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6513,6 +6513,20 @@
         "sha256": "892c6cb8740c51813de6516382a402c3764aa295dd3caf8512087f1f00edb297",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.120",
         "notes": "Find the Ifrit researcher through the Zoldaad Inn entrance and follow the castle clues in The Shield of the Weak. Missed Tablet Shards and Arcane Library chests now give directions to intermediate stops. After a crossing or climb, restart guidance for the next part of the walk.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.121",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.121/Visions-of-Grandshelt-0.2.121-Amethyst.zip",
+        "sha256": "fee5306b1740a929992105589512cd6ca952b78d7827a858b6ec8504be7cc1f1",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.121",
+        "notes": "Follow the next reachable ladder or passage to chests, objects, exits and save points, including the Resonance Stone chest on Mt. Reizan. Request directions again after crossing or climbing. In flight, choose Merchant Ships to follow a moving trader with the beacon. Steering and purchases stay manual.",
         "compatibility": null,
         "patreon": null
       }
