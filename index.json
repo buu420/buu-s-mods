@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-25T00:28:41.3018327Z",
+  "generatedAt": "2026-12-25T19:01:44.2171882Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6915,6 +6915,24 @@
         "sha256": "6cedf617994c81d845ba1dfaefffbf7ca2084b9d46084e1729006addaa5332ba",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.237",
         "notes": "Timber train mission. Story leads to Watts and across the roofs. Hear each four-digit code together and again at entry. Low tones flag the blue guard and high tones flag the red guard. Use Rotate Camera Left at the first coupling or Rotate Camera Right at the second. Entry and climbing stay manual. Windows and Steam Proton beta.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.238",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.238/WhispersOfBalamb-v0.1.238-beta-proton.zip",
+          "sha256": "2607b54c34399547cdc4c6d0fb34ed6d2dcfbda4c7d376b5921dc2a82c2da49c"
+        },
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.238/WhispersOfBalamb-v0.1.238-beta-amm.zip",
+        "sha256": "69f3a772e0a14b5585975dd8345e69f086d6fdc7cf16ff5395ee448604ee4b64",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.238",
+        "notes": "Timber train mission. Listen for four digits, the entry repeat and the result without patrol chatter. Low tone for blue, high for red. A double pulse means both guards were seen moving away. Silence does not mean the way is clear. Windows and Steam Proton beta.",
         "compatibility": null,
         "patreon": null
       }
