@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-25T19:01:44.2171882Z",
+  "generatedAt": "2026-12-26T10:04:17.7249913Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6933,6 +6933,24 @@
         "sha256": "69f3a772e0a14b5585975dd8345e69f086d6fdc7cf16ff5395ee448604ee4b64",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.238",
         "notes": "Timber train mission. Listen for four digits, the entry repeat and the result without patrol chatter. Low tone for blue, high for red. A double pulse means both guards were seen moving away. Silence does not mean the way is clear. Windows and Steam Proton beta.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.239",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.239/WhispersOfBalamb-v0.1.239-beta-proton.zip",
+          "sha256": "c52690ac16da5331eb9828a825d659c880362bbc74638c7b99e27c1d09dea498"
+        },
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.239/WhispersOfBalamb-v0.1.239-beta-amm.zip",
+        "sha256": "aa82239be9e359c8a2bf226088b4b389e0cbce4f5cd98733f0a7d9c1e4422bd8",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.239",
+        "notes": "Story now leads to Watts after party selection, then to the pub, the Drifter and the TV station as the way opens. In the Timber Maniacs side room, select Draw point under Objects for the beacon or auto-walk. Press Confirm to discover the spell. Windows and Steam Proton beta.",
         "compatibility": null,
         "patreon": null
       }
