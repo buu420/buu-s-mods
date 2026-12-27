@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-27T19:43:37.030974Z",
+  "generatedAt": "2026-12-27T21:24:19.5890645Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6569,6 +6569,20 @@
         "sha256": "8427b180efe11a2c7aae3c7d87cf9631c7bff8968f6cafeb07e0da644d2ced1b",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.122",
         "notes": "In Chapter 6, Sanctissimus Shrine now lists chests, shards, exits and save points for the section you are exploring. Browse again after changing floors. If Story only names the shrine at the gallery landing, choose the passage under Exits, doors and ladders.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.123",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.123/Visions-of-Grandshelt-0.2.123-Amethyst.zip",
+        "sha256": "be83dc43168e1481597d1c4958b062bf6bff2bd752f81e1b6551b5a7b56face8",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.123",
+        "notes": "F8, the beacon and auto-walk now guide you around the houses in Sian and to the next climb on Mt. Thunderclap. Objects and Tablet Shards explain when a walking route is blocked. This beta also improves the Sian approach, Infernal Hollow and the Colosseum, and adds USB DualSense detection for fine haptics on Proton.",
         "compatibility": null,
         "patreon": null
       }
