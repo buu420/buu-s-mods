@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-26T10:04:17.7249913Z",
+  "generatedAt": "2026-12-27T00:16:59.8299731Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6527,6 +6527,20 @@
         "sha256": "fee5306b1740a929992105589512cd6ca952b78d7827a858b6ec8504be7cc1f1",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.121",
         "notes": "Follow the next reachable ladder or passage to chests, objects, exits and save points, including the Resonance Stone chest on Mt. Reizan. Request directions again after crossing or climbing. In flight, choose Merchant Ships to follow a moving trader with the beacon. Steering and purchases stay manual.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.122",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.122/Visions-of-Grandshelt-0.2.122-Amethyst.zip",
+        "sha256": "8427b180efe11a2c7aae3c7d87cf9631c7bff8968f6cafeb07e0da644d2ced1b",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.122",
+        "notes": "In Chapter 6, Sanctissimus Shrine now lists chests, shards, exits and save points for the section you are exploring. Browse again after changing floors. If Story only names the shrine at the gallery landing, choose the passage under Exits, doors and ladders.",
         "compatibility": null,
         "patreon": null
       }
