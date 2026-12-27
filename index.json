@@ -36,6 +36,7 @@
         "what": "Prepare compatible startup and add the accessible launcher to recognized original 2013 installations.",
         "why": "Original Steam 2013 opens FF7_Launcher.exe. Compatible converted games keep their existing launch method. Blind Soldier no longer uses registry launch redirection.",
         "modifies": "For recognized original 2013 installations only: FF7_Launcher.exe, its configuration, verified .original backups, and Blind-Soldier/Launcher2013/install-manifest.json. Unrecognized or absent launchers are kept with an explanation. In every layout, removes only recognized obsolete Blind Soldier IFEO Debugger and owner values for ff7_en.exe and FFVII.exe; unrelated values, saves and game settings are preserved.",
+        "linuxChecks": null,
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
@@ -47,6 +48,7 @@
         "what": "Restore the original 2013 launcher and any original launcher configuration.",
         "why": "The accessible launcher was installed with its own verified backup and ownership record.",
         "modifies": "Restores only unchanged Blind Soldier launcher files from their verified .original backups and removes the completed launcher ownership record. Files changed since installation are preserved. Saves, game settings, 7th Heaven and FFNx are untouched.",
+        "linuxChecks": null,
         "installToGameFolder": false,
         "runOnUpdate": false,
         "runFromGameFolder": false
@@ -93,6 +95,7 @@
         "what": "removes obsolete Blind Soldier registry launch values left by earlier manager packages",
         "why": "Blind Soldier uses its native proxy bootstrap and does not require registry launch redirection",
         "modifies": "only Blind Soldier-owned Image File Execution Options values for ff7_en.exe and FFVII.exe; unrelated values are preserved",
+        "linuxChecks": null,
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
@@ -132,6 +135,7 @@
         "what": "checks the supported game, closed-game state and loader ownership; removes obsolete Foresight launch registration only when present",
         "why": "Foresight uses a game-folder loader and needs no registry entries; an older redirect must be cleared once",
         "modifies": "no registry entries on fresh installs; migration removes only matching Foresight-owned IFEO Debugger and owner values, preserving unrelated settings",
+        "linuxChecks": null,
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
@@ -239,6 +243,7 @@
         "what": "Validate the package and supported game build, require the game to be closed, and detect duplicate or unrecognized readers and shared libraries.",
         "why": "Prevent two accessibility readers from loading together and avoid replacing files owned by an unknown mod.",
         "modifies": "No files or settings. Reads only the selected game folder and the verified package staging folder.",
+        "linuxChecks": null,
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
@@ -386,6 +391,7 @@
         "what": "Check the supported Steam game files, closed-game state, complete package hashes and native dependencies.",
         "why": "Prevent an incomplete or mismatched engine installation. All game-file replacements and backups belong to the manager.",
         "modifies": "No files, settings, registry values or gameplay state. Reads the chosen game folder and verified staging package.",
+        "linuxChecks": null,
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
@@ -546,6 +552,7 @@
         "what": "Check that FighterZ is closed and verify its Steam executable and existing loader files.",
         "why": "Z Sense uses a version-specific game reader and loader. This check prevents installing over incompatible files or a standalone copy.",
         "modifies": "Read-only check of FighterZ processes and game files.",
+        "linuxChecks": null,
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
@@ -585,6 +592,7 @@
         "what": "Verify the Steam build and check for a loader conflict and a compatible x64 .NET 9 Desktop Runtime.",
         "why": "Sparking Instinct uses build-specific bindings and Reloaded II needs the .NET 9 Desktop Runtime.",
         "modifies": "Reads the game folder and installed runtime versions. If the runtime is missing, downloads Microsoft\u0027s installer and asks for Windows administrator approval. Amethyst copies the mod files after setup.",
+        "linuxChecks": null,
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
@@ -692,6 +700,24 @@
         "what": "Check the Steam executable, the x64 .NET 9 Desktop Runtime, and any existing dinput8.dll.",
         "why": "Soul Guide needs the supported game build and runtime. A different startup proxy uses the same file path.",
         "modifies": "Reads the game folder and installed runtime. It makes no changes.",
+        "linuxChecks": [
+          {
+            "type": "requiredFile",
+            "path": "SoulcaliburVI/Binaries/Win64/SoulcaliburVI.exe",
+            "sha256": [
+              "f8904e4b04bca3b47bc52a683f6190365d2eb89ee8f44f8072759e9c5e04a553"
+            ],
+            "message": "Soul Guide needs Soulcalibur VI Steam build 7575299, version 02.31.01."
+          },
+          {
+            "type": "absentOrMatches",
+            "path": "SoulcaliburVI/Binaries/Win64/dinput8.dll",
+            "sha256": [
+              "31997b992e861f0b096359837c5c908e0f067a1b59ca3f52fc41a36de44ad468"
+            ],
+            "message": "A different dinput8.dll is already installed. Back it up and resolve the loader conflict before installing Soul Guide."
+          }
+        ],
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
@@ -729,6 +755,7 @@
         "what": "Check the Steam game build, existing loader files, and Chaudloader settings.",
         "why": "The mod targets a specific game build. The check catches loader conflicts and custom settings before files are copied.",
         "modifies": "None. The checks are read-only.",
+        "linuxChecks": null,
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
@@ -765,6 +792,7 @@
         "what": "Check the supported Steam executable and existing loader and audio files.",
         "why": "Bravery\u0027s Vision hooks one verified build and uses the game folder\u0027s DirectInput loader path.",
         "modifies": "Reads the game folder and the list of running processes.",
+        "linuxChecks": null,
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
@@ -879,6 +907,7 @@
         "what": "Verify build 8131267, .NET, package integrity, and file ownership. Prepare the accessible launcher and Reloaded II profile from this installation.",
         "why": "The launcher is built locally so that your copy of the game supplies the original files. Amethyst can restore those files on uninstall.",
         "modifies": "Writes the generated launcher and profile only to temporary staging. Amethyst installs the launcher, mod files and portable profile. No saves or game settings are edited.",
+        "linuxChecks": null,
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
@@ -957,6 +986,7 @@
         "what": "Verify the game build, x64 .NET 9 Desktop Runtime and mod files. Check for conflicting loaders.",
         "why": "The reader supports Steam build 10546199 and must leave other mods intact.",
         "modifies": "This check only reads files. Amethyst installs the verified mod files and records them for removal. Saves and accessibility settings stay in place.",
+        "linuxChecks": null,
         "installToGameFolder": false,
         "runOnUpdate": true,
         "runFromGameFolder": false
