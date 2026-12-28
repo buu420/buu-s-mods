@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-28T05:04:15.8687289Z",
+  "generatedAt": "2026-12-28T10:06:25.6193696Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6583,6 +6583,20 @@
         "sha256": "be83dc43168e1481597d1c4958b062bf6bff2bd752f81e1b6551b5a7b56face8",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.123",
         "notes": "F8, the beacon and auto-walk now guide you around the houses in Sian and to the next climb on Mt. Thunderclap. Objects and Tablet Shards explain when a walking route is blocked. This beta also improves the Sian approach, Infernal Hollow and the Colosseum, and adds USB DualSense detection for fine haptics on Proton.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.124",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.124/Visions-of-Grandshelt-0.2.124-Amethyst.zip",
+        "sha256": "01d8fb889a1b886097382fd43cc3e7aa136b566726981b6fff97b15d3e8b50b3",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.124",
+        "notes": "The Shield of the Weak now guides you between the three clues in Grandshelt Castle without leaving the castle. In Kolobos Ruins, F8, the beacon and auto-walk guide you across the repaired bridge or through the lower passage to the robed figure.",
         "compatibility": null,
         "patreon": null
       }
