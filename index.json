@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-28T20:33:49.203539Z",
+  "generatedAt": "2026-12-28T22:08:42.9769919Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -7067,6 +7067,24 @@
         "sha256": "e9c73d70a353eb8c15c78b3f71635d63045711babca392c639f43179498536cf",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.240",
         "notes": "Story follows the TV studio, the residence, both Quistis conversations, the tickets and the corridor trip that unlocks Zell\u2019s train dialogue. Laguna\u2019s second dream now has a main route and optional targets for the old keys, hatches, switches and boulder. Windows and Steam Proton beta.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.241",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.241/WhispersOfBalamb-v0.1.241-beta-proton.zip",
+          "sha256": "cba4bfb5336ec318d9d1d417bf37b4d84bac039351118adf036426e45448fafc"
+        },
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.241/WhispersOfBalamb-v0.1.241-beta-amm.zip",
+        "sha256": "ca904efb3f424af3acd6844acf03c8b28ca20802f9529cc47047b1343ffbdd4e",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.241",
+        "notes": "Deling City has a Places category. From All targets press Home twice or hold LT or L2 and press Left twice. Browse to Junk shop or Item shop, then restart guidance after each crossing. Story leads from the station to the mansion guard, out to the tomb, to the sword and back. Windows and Steam Proton beta.",
         "compatibility": null,
         "patreon": null
       }
