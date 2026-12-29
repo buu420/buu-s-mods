@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-28T22:08:42.9769919Z",
+  "generatedAt": "2026-12-29T09:36:26.9499462Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -7085,6 +7085,24 @@
         "sha256": "ca904efb3f424af3acd6844acf03c8b28ca20802f9529cc47047b1343ffbdd4e",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.241",
         "notes": "Deling City has a Places category. From All targets press Home twice or hold LT or L2 and press Left twice. Browse to Junk shop or Item shop, then restart guidance after each crossing. Story leads from the station to the mansion guard, out to the tomb, to the sword and back. Windows and Steam Proton beta.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.242",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.242/WhispersOfBalamb-v0.1.242-beta-proton.zip",
+          "sha256": "a99e7f4ebe3fea2bb3e44364e0602b899964400c04cc1a42baeef7388ce42d53"
+        },
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.242/WhispersOfBalamb-v0.1.242-beta-amm.zip",
+        "sha256": "792389baf9d02accb3ae0445ccc2c83bb1a58ee0aa8d9cfea349c9ec833b3b49",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.242",
+        "notes": "Story guides Galbadia Garden through the reception room, the hall encounter and the front gate. In the Tomb of the Unknown King, use Places for Brothers and Story for the student ID. Restart the beacon or auto-walk after each crossing. Windows and Steam Proton beta.",
         "compatibility": null,
         "patreon": null
       }
