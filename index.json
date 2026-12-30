@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-29T09:36:26.9499462Z",
+  "generatedAt": "2026-12-29T23:58:51.8457992Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -7103,6 +7103,24 @@
         "sha256": "792389baf9d02accb3ae0445ccc2c83bb1a58ee0aa8d9cfea349c9ec833b3b49",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.242",
         "notes": "Story guides Galbadia Garden through the reception room, the hall encounter and the front gate. In the Tomb of the Unknown King, use Places for Brothers and Story for the student ID. Restart the beacon or auto-walk after each crossing. Windows and Steam Proton beta.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.243",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.243/WhispersOfBalamb-v0.1.243-beta-proton.zip",
+          "sha256": "8d09f9cc7de7e36a32a7a90ebe5285db900f98c470187520f54015c561482ce8"
+        },
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.243/WhispersOfBalamb-v0.1.243-beta-amm.zip",
+        "sha256": "b8d8e27e403aca060426e3f32c27d32af6b99a8d59a91911decc1a85e99ae070",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.243",
+        "notes": "On Monterosa Plateau, Story now leads to Galbadia Garden Station for the Deling City train. Follow Story to the attendant and confirm the 3,000 gil ticket yourself. On board, join the group, take the train corridor and return to the passenger car after the scene. Timetable announcements in Deling City no longer cancel navigation. Guidance follows the open aisle to the station hall. Windows and Steam Proton beta.",
         "compatibility": null,
         "patreon": null
       }
