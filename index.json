@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-29T23:58:51.8457992Z",
+  "generatedAt": "2026-12-31T20:41:56.1161868Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6597,6 +6597,20 @@
         "sha256": "01d8fb889a1b886097382fd43cc3e7aa136b566726981b6fff97b15d3e8b50b3",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.124",
         "notes": "The Shield of the Weak now guides you between the three clues in Grandshelt Castle without leaving the castle. In Kolobos Ruins, F8, the beacon and auto-walk guide you across the repaired bridge or through the lower passage to the robed figure.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.125",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.125/Visions-of-Grandshelt-0.2.125-Amethyst.zip",
+        "sha256": "ca6aff1ffa08c3a153e5c388045ee43548518f6dff85f25e5561be48490ba15e",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.125",
+        "notes": "F8, the beacon and auto-walk guide you to chests in Dragon\u2019s Maw and to chests and save points in Forest Path. When a monster blocks the trail, guidance names it as your next stop. Select your target again after the fight or passage.",
         "compatibility": null,
         "patreon": null
       }
