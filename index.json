@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2026-12-31T20:41:56.1161868Z",
+  "generatedAt": "2027-01-01T01:22:56.3878175Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -7135,6 +7135,24 @@
         "sha256": "b8d8e27e403aca060426e3f32c27d32af6b99a8d59a91911decc1a85e99ae070",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.243",
         "notes": "On Monterosa Plateau, Story now leads to Galbadia Garden Station for the Deling City train. Follow Story to the attendant and confirm the 3,000 gil ticket yourself. On board, join the group, take the train corridor and return to the passenger car after the scene. Timetable announcements in Deling City no longer cancel navigation. Guidance follows the open aisle to the station hall. Windows and Steam Proton beta.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.244",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.244/WhispersOfBalamb-v0.1.244-beta-proton.zip",
+          "sha256": "5cbc833b204b74ac4d5ee8e36bfa02d4531e713c65f415e3d85f9a6546c6358c"
+        },
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.244/WhispersOfBalamb-v0.1.244-beta-amm.zip",
+        "sha256": "e6fe48740917a2d769fca48e4c04df85a1e311191a5fdd1cfa9c6af5519af7dc",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.244",
+        "notes": "Find the parked Balamb Garden in Vehicles on the world map. From All targets press Home three times or hold LT or L2 and tap Left three times. The beacon and auto-walk guide you back. When piloting, guide to a landing site for a short tone and spoken prompt when you can get off nearby. Story adds concert, bridge, occupied Balamb, Trabia travel and Shumi return steps. Windows and Steam Proton beta.",
         "compatibility": null,
         "patreon": null
       }
