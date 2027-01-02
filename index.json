@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2027-01-02T05:56:36.2250425Z",
+  "generatedAt": "2027-01-02T07:04:17.3410765Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -1034,6 +1034,56 @@
         "screen-reader",
         "audio-cues",
         "controller-support",
+        "beta"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
+    },
+    {
+      "gameId": "bleach-rebirth-of-souls",
+      "displayName": "BLEACH Rebirth of Souls",
+      "modName": "Suzumushi",
+      "description": "Suzumushi adds screen reader support, combat sounds and movie audio descriptions to [BLEACH Rebirth of Souls on Steam](https://store.steampowered.com/app/1689620/). This beta is for **offline play on Windows x64** with English game text. Tested against Steam build 21095206.\n\nAfter installation, start your screen reader and open **Suzumushi.exe** in the **Suzumushi** subfolder of the game\u0027s installation directory. It starts BLEACH through Steam. You can make a shortcut to that file. Starting the game by itself skips the reader.\n\n- Flick the right stick left to repeat a selection or hear gauges. Flick right for help, Kikon moves, Training details or an objective.\n- Hold right for Accessibility. In Options you can also press Y or Triangle. Hold left for recent speech.\n- Hear distinct health tones for each fighter. Optional spacing cues use visible screen positions.\n- Keep ADV Display and In-Battle Subtitles on for Story. Movie descriptions have their own volume and off switch.\n\nRequires [x64 .NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0), Windows English OCR and an unobstructed game window. Some screens and prompts may be missed. [Read the guide](https://github.com/buu420/suzumushi/blob/v0.1.2/README.md) or [report a problem](https://github.com/buu420/suzumushi/issues).",
+      "steamAppId": "1689620",
+      "linuxSteamAppId": null,
+      "exeName": "BLEACH_Rebirth_of_Souls.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [
+        {
+          "id": "dotnet-10-desktop",
+          "type": "system",
+          "targetPlatforms": null,
+          "minVersion": "10.0.0",
+          "check": {
+            "registryKey": "SOFTWARE\\dotnet\\Setup\\InstalledVersions\\x64\\sharedfx\\Microsoft.WindowsDesktop.App",
+            "registryValue": null,
+            "registryHive": null,
+            "registryView": null,
+            "filePath": null
+          },
+          "fix": {
+            "downloadUrl": "https://dotnet.microsoft.com/download/dotnet/10.0",
+            "bundledPath": null,
+            "autoInstall": null,
+            "xlm": null
+          },
+          "required": true,
+          "isGameInstaller": false,
+          "versionDiscovery": null
+        }
+      ],
+      "tags": [
+        "accessibility",
+        "screen-reader",
+        "audio-description",
         "beta"
       ],
       "languages": [
@@ -7281,6 +7331,22 @@
         "sha256": "18fee30e601f44efa15ebe6326a05c1fdba1b2178d9762991ee629f7af9ce8cd",
         "changelogUrl": "https://github.com/buu420/Ki-Sense/releases/tag/v0.1.0",
         "notes": "First Windows beta for Budokai 1 HD, 2 and 3 HD. Choose a new trilogy folder and let the manager install the picker and mod. Press Up or Down and Enter to choose a game or F1 for setup. Includes compatible ports, screen reader support, positional beeps and pitched health and Ki cues. Bring your own USA game images. Some story and training screens still need testing.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
+    "bleach-rebirth-of-souls": [
+      {
+        "gameId": "bleach-rebirth-of-souls",
+        "pluginId": "buu420",
+        "version": "0.1.2",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/suzumushi/releases/download/v0.1.2/Suzumushi-0.1.2-Amethyst.zip",
+        "sha256": "edd89f1b7280f54a1b85fcc7b7a7ebac9e61976fe28f549f52baa88088c6b258",
+        "changelogUrl": "https://github.com/buu420/suzumushi/releases/tag/v0.1.2",
+        "notes": "First public Windows beta. Start your screen reader, then open **Suzumushi.exe** in the **Suzumushi** folder inside the game directory. The reader starts BLEACH through Steam. Use English and play offline.\n\nHold the right stick right for Accessibility, or press Y / Triangle in Options. Flick left for selection or gauges and right for details. Hold left for recent speech. Includes 222 narrated visual cues across 59 Story movies and two opening videos. Please test live timing, unusual menus and controller feedback. [Setup and controls](https://github.com/buu420/suzumushi/blob/v0.1.2/README.md)",
         "compatibility": null,
         "patreon": null
       }
