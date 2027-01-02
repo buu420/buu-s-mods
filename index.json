@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2027-01-02T07:28:16.7773815Z",
+  "generatedAt": "2027-01-02T08:14:32.2496458Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -674,7 +674,7 @@
       "gameId": "soulcalibur-vi",
       "displayName": "SOULCALIBUR VI",
       "modName": "Soul Guide",
-      "description": "Soul Guide adds screen reader speech, combat cues and four audio descriptions to Soulcalibur VI on Steam. Use English game text on build **7575299** (02.31.01).\n\n- Hear menus, character selection, Creation presets, colors, equipment, stickers, Training moves and button prompts.\n- In Casual Match, hear search results, room members, status changes, chat and visible controls. **F8** repeats the current screen.\n- Follow Libra of Soul missions, dialogue, player level, weapons, sorting, filters, exploration and rewards. Drona\u2019s Dojo speaks one objective at a time. **F7** reviews health, side and the visible opponent count. **F6** and **F9** toggle distance and side cues.\n- In **Explore Surrounding Area**, hear directions to visible pins, swords and dots as you move. Stop or press **F8** for the full view. Listen for side events, travel costs and arrival prompts.\n- In **Options**, press **F4** or **Y / Triangle** for Accessibility. Choose speech, sounds or both for health. Preview distance cues and adjust each volume separately.\n- Listen to descriptions during the title, the English Soul Chronicle prologue and the Museum anniversary movie.\n\n**Windows** needs the [x64 .NET 9 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/9.0), version 9.0.8 or a newer 9.0 patch. Start your screen reader before playing.\n\n**Linux testers** should use the latest Amethyst with Proton 11 and start Orca before launching. The Linux manager prepares this same beta for Proton. [Manual installation and testing notes](https://github.com/buu420/soul-guide/blob/v0.1.3/docs/linux.md)\n\nFeedback on two-player Casual Match and in-game Proton speech is especially useful. [Report a problem](https://github.com/buu420/soul-guide/issues)",
+      "description": "Soul Guide adds screen reader speech, combat cues and four audio descriptions to Soulcalibur VI on Steam. Use English game text on build **7575299** (02.31.01).\n\n- Hear menus, character selection, Creation presets, colors, equipment, stickers, Training moves and button prompts.\n- In Casual Match, hear search results, room members, status changes, chat and visible controls. **F8** repeats the current screen.\n- Follow Libra of Soul missions, dialogue, player level, weapons, sorting, filters, exploration and rewards. Drona\u2019s Dojo speaks one objective at a time. **F7** reviews health, side and the visible opponent count. **F6** and **F9** toggle distance and side cues.\n- In **Explore Surrounding Area**, X sorts, Y filters, LB and RB cycle targets, RT changes category and LT opens the target list. Follow directional beeps using the cursor. **F8** repeats. Stop tracking by returning to All.\n- Weapon shops announce the level requirement, power, gold price, style and bonuses. X sorts and Y filters by fighting style.\n- In **Options**, press **F4** or **Y / Triangle** for Accessibility. Choose speech, sounds or both for health. Preview distance cues and adjust each volume separately.\n- Listen to descriptions during the title, the English Soul Chronicle prologue and the Museum anniversary movie.\n\n**Windows** needs the [x64 .NET 9 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/9.0), version 9.0.8 or a newer 9.0 patch. Start your screen reader before playing.\n\n**Linux testers** should use the latest Amethyst with Proton 11 and start Orca before launching. The Linux manager prepares this same beta for Proton. [Manual installation and testing notes](https://github.com/buu420/soul-guide/blob/v0.1.4/docs/linux.md)\n\nFeedback on two-player Casual Match and in-game Proton speech is especially useful. [Report a problem](https://github.com/buu420/soul-guide/issues)",
       "steamAppId": "544750",
       "linuxSteamAppId": null,
       "exeName": "SoulcaliburVI/Binaries/Win64/SoulcaliburVI.exe",
@@ -6755,6 +6755,20 @@
         "sha256": "dbace84fe3d7f7a5959e615874b3ab5fc34d4a450021bf21a13b961c1edd9dab",
         "changelogUrl": "https://github.com/buu420/soul-guide/releases/tag/v0.1.3",
         "notes": "**Libra of Soul** now gives short directions while you move in Explore Surrounding Area. Pins, swords and travel dots keep their numbers as you pan. Listen for Maxi when his portrait is visible. Stop or press **F8** for the full view.\n\nHear side events, side missions and shops in Change Location. The reader distinguishes your current location from a travel offer, announces when you lack gold and reads what you spent on arrival.\n\nUse English text on Steam build 7575299 (02.31.01). Windows needs the x64 .NET 9 Desktop Runtime, 9.0.8 or a newer 9.0 patch. [Experimental Proton support](https://github.com/buu420/soul-guide/blob/v0.1.3/docs/linux.md) is included.\n\nIf directions stop or another location is mentioned nearby, please [report the area, mission, exact message and F8 response](https://github.com/buu420/soul-guide/issues).",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "soulcalibur-vi",
+        "pluginId": "buu420",
+        "version": "0.1.4",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/soul-guide/releases/download/v0.1.4/SoulGuide-0.1.4-Amethyst.zip",
+        "sha256": "7c685baab1681b4d3ae707cc99b994892218ceaba1e8feb28b296f8fef1e166c",
+        "changelogUrl": "https://github.com/buu420/soul-guide/releases/tag/v0.1.4",
+        "notes": "In **Explore Surrounding Area**, choose one visible target and follow the beeps with the cursor. **X** sorts, **Y** filters and toggles beeps, **LB / RB** cycle targets, **RT** changes category and **LT** opens the spoken list. On the default keyboard use U, I, K / L, P and O. Higher means up, lower means down. Listen for the double beep and the game\u2019s travel prompt. **F8** repeats.\n\n**Weapon shops** read level requirements, power, gold price, style and bonuses, including five previously silent rows. X sorts and Y filters by style.\n\nUse English game text on Steam build 7575299. Windows needs the x64 .NET 9 Desktop Runtime 9.0.8 or a newer 9.0 patch. [Experimental Proton instructions](https://github.com/buu420/soul-guide/blob/v0.1.4/docs/linux.md).\n\nPlease [report](https://github.com/buu420/soul-guide/issues) your chapter, location, controls and what F8 reads. Controller and screen reader feedback is especially helpful.",
         "compatibility": null,
         "patreon": null
       }
