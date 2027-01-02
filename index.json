@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2027-01-02T02:20:50.4813399Z",
+  "generatedAt": "2027-01-02T04:24:35.1191475Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -6611,6 +6611,20 @@
         "sha256": "ca6aff1ffa08c3a153e5c388045ee43548518f6dff85f25e5561be48490ba15e",
         "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.125",
         "notes": "F8, the beacon and auto-walk guide you to chests in Dragon\u2019s Maw and to chests and save points in Forest Path. When a monster blocks the trail, guidance names it as your next stop. Select your target again after the fight or passage.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-resonance",
+        "pluginId": "buu420",
+        "version": "0.2.126",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.126/Visions-of-Grandshelt-0.2.126-Amethyst.zip",
+        "sha256": "40e78392f35662a1ecd9cddf0cc4dc05e09b664f59a4af65ddf283680849733d",
+        "changelogUrl": "https://github.com/buu420/visions-of-grandshelt/releases/tag/v0.2.126",
+        "notes": "The Tablet Shards list now names landmarks in Wind Shrine and the Cave of Waters. F8, the beacon and auto-walk guide you to the next lift, pedestal, door or other stop. Select the shard again after changing rooms or floors. This update also fixes 20 failed routes in other areas.",
         "compatibility": null,
         "patreon": null
       }
