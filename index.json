@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2027-01-02T07:04:17.3410765Z",
+  "generatedAt": "2027-01-02T07:28:16.7773815Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -1047,7 +1047,7 @@
       "gameId": "bleach-rebirth-of-souls",
       "displayName": "BLEACH Rebirth of Souls",
       "modName": "Suzumushi",
-      "description": "Suzumushi adds screen reader support, combat sounds and movie audio descriptions to [BLEACH Rebirth of Souls on Steam](https://store.steampowered.com/app/1689620/). This beta is for **offline play on Windows x64** with English game text. Tested against Steam build 21095206.\n\nAfter installation, start your screen reader and open **Suzumushi.exe** in the **Suzumushi** subfolder of the game\u0027s installation directory. It starts BLEACH through Steam. You can make a shortcut to that file. Starting the game by itself skips the reader.\n\n- Flick the right stick left to repeat a selection or hear gauges. Flick right for help, Kikon moves, Training details or an objective.\n- Hold right for Accessibility. In Options you can also press Y or Triangle. Hold left for recent speech.\n- Hear distinct health tones for each fighter. Optional spacing cues use visible screen positions.\n- Keep ADV Display and In-Battle Subtitles on for Story. Movie descriptions have their own volume and off switch.\n\nRequires [x64 .NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0), Windows English OCR and an unobstructed game window. Some screens and prompts may be missed. [Read the guide](https://github.com/buu420/suzumushi/blob/v0.1.2/README.md) or [report a problem](https://github.com/buu420/suzumushi/issues).",
+      "description": "**Start your screen reader and open the Suzumushi desktop shortcut to play.** The regular BLEACH shortcut and Steam\u0027s Play button start the game without the reader.\n\nInstall or update to 0.1.3 Beta and approve Amethyst\u0027s shortcut helpers. Setup creates **Suzumushi** on your desktop. If that name is taken, look for **Suzumushi (Amethyst)**. Cleanup can remove the shortcut when you uninstall. If you don\u0027t see a shortcut, open **Suzumushi.exe** in the **Suzumushi** folder inside your game installation. For a manual install without helpers, use the [Windows ZIP](https://github.com/buu420/suzumushi/releases/download/v0.1.3/Suzumushi-0.1.3-Windows.zip).\n\nSuzumushi adds screen reader support, combat sounds and movie audio descriptions to [BLEACH Rebirth of Souls on Steam](https://store.steampowered.com/app/1689620/). This beta is for **offline play on Windows x64** with English game text. Tested against Steam build 21095206.\n\n- Flick the right stick left to repeat a selection or hear gauges. Flick right for help, Kikon moves, Training details or an objective.\n- Hold right for Accessibility. In Options you can also press Y or Triangle. Hold left for recent speech.\n- Hear distinct health tones for each fighter. Optional spacing cues use visible screen positions.\n- Keep ADV Display and In-Battle Subtitles on for Story. Movie descriptions have their own volume and off switch.\n\nRequires [x64 .NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0), Windows English OCR and an unobstructed game window. Some screens and prompts may be missed. [Read the guide](https://github.com/buu420/suzumushi/blob/v0.1.3/README.md) or [report a problem](https://github.com/buu420/suzumushi/issues).",
       "steamAppId": "1689620",
       "linuxSteamAppId": null,
       "exeName": "BLEACH_Rebirth_of_Souls.exe",
@@ -1090,8 +1090,30 @@
         "en"
       ],
       "defaultPreInstall": null,
-      "defaultPostInstall": null,
-      "defaultPostUninstall": null
+      "defaultPostInstall": {
+        "executable": "files/scripts/Install-Shortcut.exe",
+        "needsAdmin": false,
+        "failureFatal": false,
+        "what": "Create a Suzumushi desktop shortcut after installation or update. Launching BLEACH directly skips the reader.",
+        "why": "The Steam shortcut starts only the game. Suzumushi starts the reader and the game together.",
+        "modifies": "Adds Suzumushi.lnk to your desktop, or Suzumushi (Amethyst).lnk if the name is taken. Leaves existing shortcuts and Steam settings alone.",
+        "linuxChecks": null,
+        "installToGameFolder": false,
+        "runOnUpdate": true,
+        "runFromGameFolder": false
+      },
+      "defaultPostUninstall": {
+        "executable": "files/scripts/Remove-Shortcut.exe",
+        "needsAdmin": false,
+        "failureFatal": false,
+        "what": "Remove the desktop shortcut created for this installation of Suzumushi.",
+        "why": "The game\u0027s installation folder does not include the Windows desktop, so removing the mod files would leave a broken shortcut.",
+        "modifies": "Removes only a Suzumushi.lnk or Suzumushi (Amethyst).lnk with the Amethyst description and this installation\u0027s target. Leaves other shortcuts in place.",
+        "linuxChecks": null,
+        "installToGameFolder": false,
+        "runOnUpdate": false,
+        "runFromGameFolder": false
+      }
     }
   ],
   "releasesByGameId": {
@@ -7347,6 +7369,20 @@
         "sha256": "edd89f1b7280f54a1b85fcc7b7a7ebac9e61976fe28f549f52baa88088c6b258",
         "changelogUrl": "https://github.com/buu420/suzumushi/releases/tag/v0.1.2",
         "notes": "First public Windows beta. Start your screen reader, then open **Suzumushi.exe** in the **Suzumushi** folder inside the game directory. The reader starts BLEACH through Steam. Use English and play offline.\n\nHold the right stick right for Accessibility, or press Y / Triangle in Options. Flick left for selection or gauges and right for details. Hold left for recent speech. Includes 222 narrated visual cues across 59 Story movies and two opening videos. Please test live timing, unusual menus and controller feedback. [Setup and controls](https://github.com/buu420/suzumushi/blob/v0.1.2/README.md)",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "bleach-rebirth-of-souls",
+        "pluginId": "buu420",
+        "version": "0.1.3",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/buu420/suzumushi/releases/download/v0.1.3/Suzumushi-0.1.3-Amethyst.zip",
+        "sha256": "3f60bdb28cdeb48fb13ad8565ad8c9d6167970d821323ea5f48141116b90d79e",
+        "changelogUrl": "https://github.com/buu420/suzumushi/releases/tag/v0.1.3",
+        "notes": "**Use the Suzumushi desktop shortcut each time you play.** The regular BLEACH shortcut and Steam\u0027s Play button start the game without the reader.\n\nApprove the shortcut helpers when installing or updating from 0.1.2. If the name is in use, look for **Suzumushi (Amethyst)**. If there is no shortcut, open **Suzumushi.exe** inside the game\u0027s **Suzumushi** folder. Declining the setup prompt cancels the install or update. Approve cleanup at uninstall to remove the shortcut.\n\nUse English and play offline. [Setup and controls](https://github.com/buu420/suzumushi/blob/v0.1.3/README.md)",
         "compatibility": null,
         "patreon": null
       }
