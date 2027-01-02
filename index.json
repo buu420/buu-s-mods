@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2027-01-01T23:15:54.0427583Z",
+  "generatedAt": "2027-01-02T02:20:50.4813399Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -7171,6 +7171,24 @@
         "sha256": "9896b31ea89dda0954eae02cd8ef2c7253e5e367c728246176dbe4e95470285b",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.245",
         "notes": "Story now guides the Deling City mission across the rooftops and through the sewers to the gate switch. Grates have distinct names. Find the optional Brothers encounters in Story, Places and Objects in their rooms. Squall and Irvine get earlier Limit Break instructions. Windows and Steam Proton beta.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.246",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.246/WhispersOfBalamb-v0.1.246-beta-proton.zip",
+          "sha256": "a54d21d26fa7e2a190e62f448bfb4937e8c77566ee81d22eb11622ff8b067ebd"
+        },
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.246/WhispersOfBalamb-v0.1.246-beta-amm.zip",
+        "sha256": "b20f6a491837b98dc66f4059d213cf4282891ed87a340da4759ac5d729cc8566",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.246",
+        "notes": "World map Places groups reachable destinations by continent. From All targets, press Home or hold LT or L2 and press Left four times for Places, three for Vehicles, or once for Story. After Trabia choose the Galbadia Garden approach in Centra. The parked Garden stays available off camera on reachable ground. The beacon follows the coast and wraps across the ocean. You steer and board manually. Windows and Steam Proton beta.",
         "compatibility": null,
         "patreon": null
       }
