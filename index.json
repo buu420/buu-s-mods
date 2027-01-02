@@ -1,7 +1,7 @@
 {
   "pluginId": "buu420",
   "repoVersion": "1",
-  "generatedAt": "2027-01-02T04:24:35.1191475Z",
+  "generatedAt": "2027-01-02T05:56:36.2250425Z",
   "games": [
     {
       "gameId": "ffviiold",
@@ -7203,6 +7203,24 @@
         "sha256": "b20f6a491837b98dc66f4059d213cf4282891ed87a340da4759ac5d729cc8566",
         "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.246",
         "notes": "World map Places groups reachable destinations by continent. From All targets, press Home or hold LT or L2 and press Left four times for Places, three for Vehicles, or once for Story. After Trabia choose the Galbadia Garden approach in Centra. The parked Garden stays available off camera on reachable ground. The beacon follows the coast and wraps across the ocean. You steer and board manually. Windows and Steam Proton beta.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "final-fantasy-viii-remastered",
+        "pluginId": "buu420",
+        "version": "0.1.247",
+        "channel": "beta",
+        "targetPlatform": "windows",
+        "linuxPackage": {
+          "targetPlatform": "proton",
+          "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.247/WhispersOfBalamb-v0.1.247-beta-proton.zip",
+          "sha256": "8b044da8c19c0904e6e6ee54b0e247121021f2389a1d883e29dd6d2f701ccaee"
+        },
+        "packageUrl": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.247/WhispersOfBalamb-v0.1.247-beta-amm.zip",
+        "sha256": "d68d2b22450cc881f30444977bfb174d47a7be0d6b07d18e03003cf51e18e457",
+        "changelogUrl": "https://github.com/buu420/whispers-of-balamb/releases/tag/v0.1.247",
+        "notes": "Story now follows Laguna through Winhill, back to the Ruby Dragon after the save point and through the Esthar laboratories. From All targets press Home then Page Down, or hold LT or L2 and press D-pad Left then Down. In the pub, speak to Kiros. Choose \u201CLet\u2019s talk later...\u201D to start the patrol. Check Story again after each conversation, crossing or battle. Windows and Steam Proton beta.",
         "compatibility": null,
         "patreon": null
       }
